@@ -1,0 +1,15 @@
+import React,{useState,useEffect,useRef} from 'react';
+import {createPortal} from 'react-dom';
+import {Trash2,X} from 'lucide-react';
+export default function DeleteEquipment({equipment,onDeleted,demo=false,rentals=[]}){
+ const [open,setOpen]=useState(false),[busy,setBusy]=useState(false),[error,setError]=useState('');
+ const cancel=useRef(null),dialog=useRef(null),trigger=useRef(null);
+ useEffect(()=>{if(!open)return;const previous=document.body.style.overflow;document.body.style.overflow='hidden';cancel.current?.focus();return()=>{document.body.style.overflow=previous;trigger.current?.focus()}},[open]);
+ async function remove(){if(busy)return;setBusy(true);setError('');try{
+  if(demo){if(equipment.status==='Rented'||rentals.some(r=>r.equipment===equipment.name))throw Error('This equipment has rental records and cannot be deleted.');}
+  else{const response=await fetch('/ProjectVault/api/index.php?action=delete-equipment',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({id:equipment.id})});const data=await response.json();if(!response.ok)throw Error(data.error||'Could not delete equipment.');}
+  setOpen(false);await onDeleted(equipment.id);
+ }catch(e){setError(e.message)}finally{setBusy(false)}}
+ function keyboard(e){if(e.key==='Escape'&&!busy){e.preventDefault();setOpen(false)}if(e.key==='Tab'){const controls=dialog.current.querySelectorAll('button:not(:disabled)');if(!controls.length){e.preventDefault();return;}const first=controls[0],last=controls[controls.length-1];if(e.shiftKey&&document.activeElement===first){e.preventDefault();last.focus()}else if(!e.shiftKey&&document.activeElement===last){e.preventDefault();first.focus()}}}
+ return <><button ref={trigger} className="equipment-delete-button" aria-label={'Delete '+equipment.name} title="Delete equipment" onClick={()=>{setError('');setOpen(true)}}><Trash2 size={15}/></button>{open&&createPortal(<div className="logout-backdrop" onClick={()=>{if(!busy)setOpen(false)}} onKeyDown={keyboard}><section ref={dialog} className="logout-dialog equipment-delete-dialog" role="dialog" aria-modal="true" aria-labelledby="equipment-delete-title" aria-describedby="equipment-delete-description" aria-busy={busy} onClick={e=>e.stopPropagation()}><button className="logout-close" aria-label="Cancel deletion" disabled={busy} onClick={()=>setOpen(false)}><X size={18}/></button><div className="logout-symbol"><Trash2 size={24}/></div><span className="logout-kicker">EQUIPMENT INVENTORY</span><h2 id="equipment-delete-title">Delete equipment?</h2><p id="equipment-delete-description">Are you sure you want to delete <strong>{equipment.name}</strong>? This action cannot be undone. Equipment with rental records cannot be deleted.</p>{error&&<p className="logout-error" role="alert">{error}</p>}<div className="logout-actions"><button ref={cancel} disabled={busy} onClick={()=>setOpen(false)}>Cancel</button><button disabled={busy} onClick={remove}><Trash2 size={15}/>{busy?'Deleting…':'Delete equipment'}</button></div></section></div>,document.body)}</>;
+}

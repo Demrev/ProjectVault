@@ -1,0 +1,20 @@
+CREATE TABLE IF NOT EXISTS rental_requests (
+ id VARCHAR(30) PRIMARY KEY,
+ customer_user_id INT NOT NULL,
+ equipment_id INT NOT NULL,
+ start DATE NOT NULL,
+ end DATE NOT NULL,
+ daily_rate DECIMAL(10,2) NOT NULL,
+ total DECIMAL(10,2) NOT NULL,
+ note VARCHAR(1000) NOT NULL DEFAULT '',
+ status ENUM('Pending','Approved','Declined') NOT NULL DEFAULT 'Pending',
+ review_note VARCHAR(500) NOT NULL DEFAULT '',
+ rental_id VARCHAR(30) NULL UNIQUE,
+ created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
+ reviewed_at TIMESTAMP NULL,
+ FOREIGN KEY (customer_user_id) REFERENCES users(id),
+ FOREIGN KEY (equipment_id) REFERENCES equipment(id),
+ FOREIGN KEY (rental_id) REFERENCES rentals(id),
+ INDEX customer_requests (customer_user_id,status),
+ INDEX equipment_requests (equipment_id,start,end)
+) CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci;

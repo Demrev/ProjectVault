@@ -1,0 +1,6 @@
+node_modules/
+/dist/
+//api/config.local.php
+//uploads/*
+//!uploads/.htaccess
+//artifacts/

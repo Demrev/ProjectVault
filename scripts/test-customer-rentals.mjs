@@ -1,0 +1,14 @@
+import assert from 'node:assert/strict';
+import {rentalStatus,todayInShanghai,upcomingEvents} from '../src/customer-rentals.js';
+const today='2026-11-14';
+const active={id:'active',start:'2026-11-12',end:'2026-11-16',status:'Active'};
+assert.equal(rentalStatus(active,today),'Active');
+assert.equal(rentalStatus({...active,end:today},today),'Due today');
+assert.equal(rentalStatus({...active,end:'2026-11-13'},today),'Overdue');
+assert.equal(rentalStatus({...active,start:'2026-11-17',end:'2026-11-20'},today),'Upcoming');
+assert.equal(rentalStatus({...active,end:'2026-11-13',status:'Returned'},today),'Returned');
+assert.equal(todayInShanghai(new Date('2026-11-13T17:00:00Z')),today);
+const future={id:'future',start:'2026-11-17',end:'2026-11-20',status:'Active'};
+assert.deepEqual(upcomingEvents([future,active,{...active,status:'Returned'}],today).map(e=>[e.type,e.date]),[['Return','2026-11-16'],['Pickup','2026-11-17'],['Return','2026-11-20']]);
+assert.deepEqual(upcomingEvents([],today),[]);
+console.log('Customer rental date, status, and calendar ordering checks passed.');

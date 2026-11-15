@@ -1,0 +1,956 @@
+[
+  {
+    "name": "Admin login",
+    "width": 320,
+    "height": 568,
+    "passed": true
+  },
+  {
+    "name": "Customer login",
+    "width": 320,
+    "height": 568,
+    "passed": true
+  },
+  {
+    "name": "Customer registration",
+    "width": 320,
+    "height": 568,
+    "passed": true
+  },
+  {
+    "name": "admin overview",
+    "width": 320,
+    "height": 568,
+    "passed": true
+  },
+  {
+    "name": "Admin Equipment",
+    "width": 320,
+    "height": 568,
+    "passed": true
+  },
+  {
+    "name": "Admin Rentals",
+    "width": 320,
+    "height": 568,
+    "passed": true
+  },
+  {
+    "name": "Admin Requests",
+    "width": 320,
+    "height": 568,
+    "passed": true
+  },
+  {
+    "name": "Admin Customers",
+    "width": 320,
+    "height": 568,
+    "passed": true
+  },
+  {
+    "name": "Admin Reports",
+    "width": 320,
+    "height": 568,
+    "passed": true
+  },
+  {
+    "name": "Add equipment dialog",
+    "width": 320,
+    "height": 568,
+    "passed": true
+  },
+  {
+    "name": "Replace equipment image dialog",
+    "width": 320,
+    "height": 568,
+    "passed": true
+  },
+  {
+    "name": "Delete equipment confirmation",
+    "width": 320,
+    "height": 568,
+    "passed": true
+  },
+  {
+    "name": "Approve request dialog",
+    "width": 320,
+    "height": 568,
+    "passed": true
+  },
+  {
+    "name": "Decline request dialog",
+    "width": 320,
+    "height": 568,
+    "passed": true
+  },
+  {
+    "name": "admin logout confirmation",
+    "width": 320,
+    "height": 568,
+    "passed": true
+  },
+  {
+    "name": "customer overview",
+    "width": 320,
+    "height": 568,
+    "passed": true
+  },
+  {
+    "name": "Customer Browse equipment",
+    "width": 320,
+    "height": 568,
+    "passed": true
+  },
+  {
+    "name": "Customer My requests",
+    "width": 320,
+    "height": 568,
+    "passed": true
+  },
+  {
+    "name": "Customer My rentals",
+    "width": 320,
+    "height": 568,
+    "passed": true
+  },
+  {
+    "name": "Customer rental details",
+    "width": 320,
+    "height": 568,
+    "passed": true
+  },
+  {
+    "name": "Customer request form",
+    "width": 320,
+    "height": 568,
+    "passed": true
+  },
+  {
+    "name": "customer logout confirmation",
+    "width": 320,
+    "height": 568,
+    "passed": true
+  },
+  {
+    "name": "Admin login",
+    "width": 375,
+    "height": 812,
+    "passed": true
+  },
+  {
+    "name": "Customer login",
+    "width": 375,
+    "height": 812,
+    "passed": true
+  },
+  {
+    "name": "Customer registration",
+    "width": 375,
+    "height": 812,
+    "passed": true
+  },
+  {
+    "name": "admin overview",
+    "width": 375,
+    "height": 812,
+    "passed": true
+  },
+  {
+    "name": "Admin Equipment",
+    "width": 375,
+    "height": 812,
+    "passed": true
+  },
+  {
+    "name": "Admin Rentals",
+    "width": 375,
+    "height": 812,
+    "passed": true
+  },
+  {
+    "name": "Admin Requests",
+    "width": 375,
+    "height": 812,
+    "passed": true
+  },
+  {
+    "name": "Admin Customers",
+    "width": 375,
+    "height": 812,
+    "passed": true
+  },
+  {
+    "name": "Admin Reports",
+    "width": 375,
+    "height": 812,
+    "passed": true
+  },
+  {
+    "name": "Add equipment dialog",
+    "width": 375,
+    "height": 812,
+    "passed": true
+  },
+  {
+    "name": "Replace equipment image dialog",
+    "width": 375,
+    "height": 812,
+    "passed": true
+  },
+  {
+    "name": "Delete equipment confirmation",
+    "width": 375,
+    "height": 812,
+    "passed": true
+  },
+  {
+    "name": "Approve request dialog",
+    "width": 375,
+    "height": 812,
+    "passed": true
+  },
+  {
+    "name": "Decline request dialog",
+    "width": 375,
+    "height": 812,
+    "passed": true
+  },
+  {
+    "name": "admin logout confirmation",
+    "width": 375,
+    "height": 812,
+    "passed": true
+  },
+  {
+    "name": "customer overview",
+    "width": 375,
+    "height": 812,
+    "passed": true
+  },
+  {
+    "name": "Customer Browse equipment",
+    "width": 375,
+    "height": 812,
+    "passed": true
+  },
+  {
+    "name": "Customer My requests",
+    "width": 375,
+    "height": 812,
+    "passed": true
+  },
+  {
+    "name": "Customer My rentals",
+    "width": 375,
+    "height": 812,
+    "passed": true
+  },
+  {
+    "name": "Customer rental details",
+    "width": 375,
+    "height": 812,
+    "passed": true
+  },
+  {
+    "name": "Customer request form",
+    "width": 375,
+    "height": 812,
+    "passed": true
+  },
+  {
+    "name": "customer logout confirmation",
+    "width": 375,
+    "height": 812,
+    "passed": true
+  },
+  {
+    "name": "Admin login",
+    "width": 768,
+    "height": 1024,
+    "passed": true
+  },
+  {
+    "name": "Customer login",
+    "width": 768,
+    "height": 1024,
+    "passed": true
+  },
+  {
+    "name": "Customer registration",
+    "width": 768,
+    "height": 1024,
+    "passed": true
+  },
+  {
+    "name": "admin overview",
+    "width": 768,
+    "height": 1024,
+    "passed": true
+  },
+  {
+    "name": "Admin Equipment",
+    "width": 768,
+    "height": 1024,
+    "passed": true
+  },
+  {
+    "name": "Admin Rentals",
+    "width": 768,
+    "height": 1024,
+    "passed": true
+  },
+  {
+    "name": "Admin Requests",
+    "width": 768,
+    "height": 1024,
+    "passed": true
+  },
+  {
+    "name": "Admin Customers",
+    "width": 768,
+    "height": 1024,
+    "passed": true
+  },
+  {
+    "name": "Admin Reports",
+    "width": 768,
+    "height": 1024,
+    "passed": true
+  },
+  {
+    "name": "Admin workspace settings",
+    "width": 768,
+    "height": 1024,
+    "passed": true
+  },
+  {
+    "name": "Add equipment dialog",
+    "width": 768,
+    "height": 1024,
+    "passed": true
+  },
+  {
+    "name": "Replace equipment image dialog",
+    "width": 768,
+    "height": 1024,
+    "passed": true
+  },
+  {
+    "name": "Delete equipment confirmation",
+    "width": 768,
+    "height": 1024,
+    "passed": true
+  },
+  {
+    "name": "Approve request dialog",
+    "width": 768,
+    "height": 1024,
+    "passed": true
+  },
+  {
+    "name": "Decline request dialog",
+    "width": 768,
+    "height": 1024,
+    "passed": true
+  },
+  {
+    "name": "admin logout confirmation",
+    "width": 768,
+    "height": 1024,
+    "passed": true
+  },
+  {
+    "name": "customer overview",
+    "width": 768,
+    "height": 1024,
+    "passed": true
+  },
+  {
+    "name": "Customer Browse equipment",
+    "width": 768,
+    "height": 1024,
+    "passed": true
+  },
+  {
+    "name": "Customer My requests",
+    "width": 768,
+    "height": 1024,
+    "passed": true
+  },
+  {
+    "name": "Customer My rentals",
+    "width": 768,
+    "height": 1024,
+    "passed": true
+  },
+  {
+    "name": "Customer rental details",
+    "width": 768,
+    "height": 1024,
+    "passed": true
+  },
+  {
+    "name": "Customer request form",
+    "width": 768,
+    "height": 1024,
+    "passed": true
+  },
+  {
+    "name": "customer logout confirmation",
+    "width": 768,
+    "height": 1024,
+    "passed": true
+  },
+  {
+    "name": "Admin login",
+    "width": 844,
+    "height": 390,
+    "passed": true
+  },
+  {
+    "name": "Customer login",
+    "width": 844,
+    "height": 390,
+    "passed": true
+  },
+  {
+    "name": "Customer registration",
+    "width": 844,
+    "height": 390,
+    "passed": true
+  },
+  {
+    "name": "admin overview",
+    "width": 844,
+    "height": 390,
+    "passed": true
+  },
+  {
+    "name": "Admin Equipment",
+    "width": 844,
+    "height": 390,
+    "passed": true
+  },
+  {
+    "name": "Admin Rentals",
+    "width": 844,
+    "height": 390,
+    "passed": true
+  },
+  {
+    "name": "Admin Requests",
+    "width": 844,
+    "height": 390,
+    "passed": true
+  },
+  {
+    "name": "Admin Customers",
+    "width": 844,
+    "height": 390,
+    "passed": true
+  },
+  {
+    "name": "Admin Reports",
+    "width": 844,
+    "height": 390,
+    "passed": true
+  },
+  {
+    "name": "Admin workspace settings",
+    "width": 844,
+    "height": 390,
+    "passed": true
+  },
+  {
+    "name": "Add equipment dialog",
+    "width": 844,
+    "height": 390,
+    "passed": true
+  },
+  {
+    "name": "Replace equipment image dialog",
+    "width": 844,
+    "height": 390,
+    "passed": true
+  },
+  {
+    "name": "Delete equipment confirmation",
+    "width": 844,
+    "height": 390,
+    "passed": true
+  },
+  {
+    "name": "Approve request dialog",
+    "width": 844,
+    "height": 390,
+    "passed": true
+  },
+  {
+    "name": "Decline request dialog",
+    "width": 844,
+    "height": 390,
+    "passed": true
+  },
+  {
+    "name": "admin logout confirmation",
+    "width": 844,
+    "height": 390,
+    "passed": true
+  },
+  {
+    "name": "customer overview",
+    "width": 844,
+    "height": 390,
+    "passed": true
+  },
+  {
+    "name": "Customer Browse equipment",
+    "width": 844,
+    "height": 390,
+    "passed": true
+  },
+  {
+    "name": "Customer My requests",
+    "width": 844,
+    "height": 390,
+    "passed": true
+  },
+  {
+    "name": "Customer My rentals",
+    "width": 844,
+    "height": 390,
+    "passed": true
+  },
+  {
+    "name": "Customer rental details",
+    "width": 844,
+    "height": 390,
+    "passed": true
+  },
+  {
+    "name": "Customer request form",
+    "width": 844,
+    "height": 390,
+    "passed": true
+  },
+  {
+    "name": "customer logout confirmation",
+    "width": 844,
+    "height": 390,
+    "passed": true
+  },
+  {
+    "name": "Admin login",
+    "width": 1024,
+    "height": 768,
+    "passed": true
+  },
+  {
+    "name": "Customer login",
+    "width": 1024,
+    "height": 768,
+    "passed": true
+  },
+  {
+    "name": "Customer registration",
+    "width": 1024,
+    "height": 768,
+    "passed": true
+  },
+  {
+    "name": "admin overview",
+    "width": 1024,
+    "height": 768,
+    "passed": true
+  },
+  {
+    "name": "Admin Equipment",
+    "width": 1024,
+    "height": 768,
+    "passed": true
+  },
+  {
+    "name": "Admin Rentals",
+    "width": 1024,
+    "height": 768,
+    "passed": true
+  },
+  {
+    "name": "Admin Requests",
+    "width": 1024,
+    "height": 768,
+    "passed": true
+  },
+  {
+    "name": "Admin Customers",
+    "width": 1024,
+    "height": 768,
+    "passed": true
+  },
+  {
+    "name": "Admin Reports",
+    "width": 1024,
+    "height": 768,
+    "passed": true
+  },
+  {
+    "name": "Admin workspace settings",
+    "width": 1024,
+    "height": 768,
+    "passed": true
+  },
+  {
+    "name": "Add equipment dialog",
+    "width": 1024,
+    "height": 768,
+    "passed": true
+  },
+  {
+    "name": "Replace equipment image dialog",
+    "width": 1024,
+    "height": 768,
+    "passed": true
+  },
+  {
+    "name": "Delete equipment confirmation",
+    "width": 1024,
+    "height": 768,
+    "passed": true
+  },
+  {
+    "name": "Approve request dialog",
+    "width": 1024,
+    "height": 768,
+    "passed": true
+  },
+  {
+    "name": "Decline request dialog",
+    "width": 1024,
+    "height": 768,
+    "passed": true
+  },
+  {
+    "name": "admin logout confirmation",
+    "width": 1024,
+    "height": 768,
+    "passed": true
+  },
+  {
+    "name": "customer overview",
+    "width": 1024,
+    "height": 768,
+    "passed": true
+  },
+  {
+    "name": "Customer Browse equipment",
+    "width": 1024,
+    "height": 768,
+    "passed": true
+  },
+  {
+    "name": "Customer My requests",
+    "width": 1024,
+    "height": 768,
+    "passed": true
+  },
+  {
+    "name": "Customer My rentals",
+    "width": 1024,
+    "height": 768,
+    "passed": true
+  },
+  {
+    "name": "Customer rental details",
+    "width": 1024,
+    "height": 768,
+    "passed": true
+  },
+  {
+    "name": "Customer request form",
+    "width": 1024,
+    "height": 768,
+    "passed": true
+  },
+  {
+    "name": "customer logout confirmation",
+    "width": 1024,
+    "height": 768,
+    "passed": true
+  },
+  {
+    "name": "Admin login",
+    "width": 1440,
+    "height": 900,
+    "passed": true
+  },
+  {
+    "name": "Customer login",
+    "width": 1440,
+    "height": 900,
+    "passed": true
+  },
+  {
+    "name": "Customer registration",
+    "width": 1440,
+    "height": 900,
+    "passed": true
+  },
+  {
+    "name": "admin overview",
+    "width": 1440,
+    "height": 900,
+    "passed": true
+  },
+  {
+    "name": "Admin Equipment",
+    "width": 1440,
+    "height": 900,
+    "passed": true
+  },
+  {
+    "name": "Admin Rentals",
+    "width": 1440,
+    "height": 900,
+    "passed": true
+  },
+  {
+    "name": "Admin Requests",
+    "width": 1440,
+    "height": 900,
+    "passed": true
+  },
+  {
+    "name": "Admin Customers",
+    "width": 1440,
+    "height": 900,
+    "passed": true
+  },
+  {
+    "name": "Admin Reports",
+    "width": 1440,
+    "height": 900,
+    "passed": true
+  },
+  {
+    "name": "Admin workspace settings",
+    "width": 1440,
+    "height": 900,
+    "passed": true
+  },
+  {
+    "name": "Add equipment dialog",
+    "width": 1440,
+    "height": 900,
+    "passed": true
+  },
+  {
+    "name": "Replace equipment image dialog",
+    "width": 1440,
+    "height": 900,
+    "passed": true
+  },
+  {
+    "name": "Delete equipment confirmation",
+    "width": 1440,
+    "height": 900,
+    "passed": true
+  },
+  {
+    "name": "Approve request dialog",
+    "width": 1440,
+    "height": 900,
+    "passed": true
+  },
+  {
+    "name": "Decline request dialog",
+    "width": 1440,
+    "height": 900,
+    "passed": true
+  },
+  {
+    "name": "admin logout confirmation",
+    "width": 1440,
+    "height": 900,
+    "passed": true
+  },
+  {
+    "name": "customer overview",
+    "width": 1440,
+    "height": 900,
+    "passed": true
+  },
+  {
+    "name": "Customer Browse equipment",
+    "width": 1440,
+    "height": 900,
+    "passed": true
+  },
+  {
+    "name": "Customer My requests",
+    "width": 1440,
+    "height": 900,
+    "passed": true
+  },
+  {
+    "name": "Customer My rentals",
+    "width": 1440,
+    "height": 900,
+    "passed": true
+  },
+  {
+    "name": "Customer rental details",
+    "width": 1440,
+    "height": 900,
+    "passed": true
+  },
+  {
+    "name": "Customer request form",
+    "width": 1440,
+    "height": 900,
+    "passed": true
+  },
+  {
+    "name": "customer logout confirmation",
+    "width": 1440,
+    "height": 900,
+    "passed": true
+  },
+  {
+    "name": "Admin login",
+    "width": 1920,
+    "height": 1080,
+    "passed": true
+  },
+  {
+    "name": "Customer login",
+    "width": 1920,
+    "height": 1080,
+    "passed": true
+  },
+  {
+    "name": "Customer registration",
+    "width": 1920,
+    "height": 1080,
+    "passed": true
+  },
+  {
+    "name": "admin overview",
+    "width": 1920,
+    "height": 1080,
+    "passed": true
+  },
+  {
+    "name": "Admin Equipment",
+    "width": 1920,
+    "height": 1080,
+    "passed": true
+  },
+  {
+    "name": "Admin Rentals",
+    "width": 1920,
+    "height": 1080,
+    "passed": true
+  },
+  {
+    "name": "Admin Requests",
+    "width": 1920,
+    "height": 1080,
+    "passed": true
+  },
+  {
+    "name": "Admin Customers",
+    "width": 1920,
+    "height": 1080,
+    "passed": true
+  },
+  {
+    "name": "Admin Reports",
+    "width": 1920,
+    "height": 1080,
+    "passed": true
+  },
+  {
+    "name": "Admin workspace settings",
+    "width": 1920,
+    "height": 1080,
+    "passed": true
+  },
+  {
+    "name": "Add equipment dialog",
+    "width": 1920,
+    "height": 1080,
+    "passed": true
+  },
+  {
+    "name": "Replace equipment image dialog",
+    "width": 1920,
+    "height": 1080,
+    "passed": true
+  },
+  {
+    "name": "Delete equipment confirmation",
+    "width": 1920,
+    "height": 1080,
+    "passed": true
+  },
+  {
+    "name": "Approve request dialog",
+    "width": 1920,
+    "height": 1080,
+    "passed": true
+  },
+  {
+    "name": "Decline request dialog",
+    "width": 1920,
+    "height": 1080,
+    "passed": true
+  },
+  {
+    "name": "admin logout confirmation",
+    "width": 1920,
+    "height": 1080,
+    "passed": true
+  },
+  {
+    "name": "customer overview",
+    "width": 1920,
+    "height": 1080,
+    "passed": true
+  },
+  {
+    "name": "Customer Browse equipment",
+    "width": 1920,
+    "height": 1080,
+    "passed": true
+  },
+  {
+    "name": "Customer My requests",
+    "width": 1920,
+    "height": 1080,
+    "passed": true
+  },
+  {
+    "name": "Customer My rentals",
+    "width": 1920,
+    "height": 1080,
+    "passed": true
+  },
+  {
+    "name": "Customer rental details",
+    "width": 1920,
+    "height": 1080,
+    "passed": true
+  },
+  {
+    "name": "Customer request form",
+    "width": 1920,
+    "height": 1080,
+    "passed": true
+  },
+  {
+    "name": "customer logout confirmation",
+    "width": 1920,
+    "height": 1080,
+    "passed": true
+  }
+]

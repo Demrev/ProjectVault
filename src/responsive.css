@@ -1,0 +1,149 @@
+/* Shared layout rules loaded after page themes so every workspace behaves consistently. */
+html{scrollbar-gutter:stable}body{min-width:320px}img{max-width:100%}button,input,select,textarea{touch-action:manipulation}button{flex-shrink:0}button:disabled{cursor:not-allowed}
+.app,.customer-shell,.auth-page{width:100%;min-width:0}
+.admin-app>.sidebar,.customer-sidebar{height:100vh;height:100dvh;overflow-y:auto;overscroll-behavior:contain;scrollbar-width:thin}
+.admin-app .sidebar-bottom,.customer-sidebar-foot{padding-top:20px;flex-shrink:0}
+.admin-app .sidebar nav,.customer-sidebar nav{flex-shrink:0}
+.admin-app>main,.customer-main,.content,.customer-content,.auth-form-wrap,.auth-form,.admin-insights>*,.admin-bottom-insights>*,.customer-overview-grid>*,.customer-grid>*,.equipment-grid>*,.request-product-grid>*{min-width:0}
+.admin-app .page-heading>div:first-child,.customer-heading>div:first-child,.section-heading>div:first-child,.request-section-heading>div:first-child,.customer-section-title>div:first-child{min-width:0}
+.page-heading h1,.customer-heading h1,.section-heading h2,.request-section-heading h2,.customer-section-title h2,.customer-card h2,.customer-card p,.equipment-info h3,.equipment-info p,.request-product-info h3,.request-product-info p,.spotlight-booking strong,.request-selected-product b,.request-selected-product span{overflow-wrap:anywhere}
+.admin-app .page-heading,.customer-heading,.section-heading,.request-section-heading,.customer-section-title{flex-wrap:wrap}
+.admin-app .page-heading,.customer-heading{row-gap:18px}
+.admin-heading-actions{flex-shrink:0;flex-wrap:wrap}
+.search,.request-search,.search-tools,.inventory-tools,.customer-rental-tools,.request-catalog-tools{min-width:0;max-width:100%}
+.search input,.request-search input{min-width:0;max-width:100%}
+.search input,.request-search input{margin:0;padding:0;min-height:24px;display:block}
+.admin-period select{margin:0;padding:0;min-height:24px;width:auto;display:block}
+.category-tabs,.customer-filters,.request-status-filters{max-width:100%;overflow-x:auto;overscroll-behavior-x:contain}
+.category-tabs button,.customer-filters button,.request-status-filters button{flex-shrink:0}
+.table-scroll{max-width:100%;overscroll-behavior-x:contain}
+.modal,.request-dialog,.logout-dialog{width:min(100%,480px);max-width:100%;min-width:0;max-height:calc(100vh - 40px);max-height:calc(100dvh - 40px);overflow-y:auto;overscroll-behavior:contain;scrollbar-width:thin}
+.modal-backdrop,.request-backdrop,.logout-backdrop{padding:20px;overflow-y:auto}
+.modal h2,.request-dialog h2,.logout-dialog h2{padding-right:20px;overflow-wrap:anywhere}
+.modal-close,.request-close,.logout-close{min-width:40px;min-height:40px;top:10px;right:10px}
+.modal input,.modal select,.modal textarea,.request-dialog input,.request-dialog select,.request-dialog textarea,.auth-form input{min-width:0;max-width:100%;box-sizing:border-box}
+.form-row>label,.request-date-fields>label{min-width:0}
+.request-row-body,.request-selected-product>div,.request-row-actions,.customer-rental-info,.customer-rental-price,.customer-event>div:nth-child(2){min-width:0}
+.request-row p,.request-row small,.request-row-actions strong,.request-review-summary strong,.customer-detail-grid dd{overflow-wrap:anywhere}
+.request-row-body p>svg{flex-shrink:0}
+.request-selected-product>img,.request-selected-product>.request-image-fallback{flex-shrink:0}
+.request-selected-product>.request-image-fallback{display:grid;margin:0}
+.admin-chart{min-width:0}.admin-chart-scale{max-width:70px;overflow-wrap:anywhere}.admin-chart-bars{min-width:0}.admin-chart-column{min-width:0}
+.equipment-photo-preview{display:block;object-fit:contain;background:#f2f5ec}
+.equipment-photo-picker>svg,.request-success>svg,.customer-error>svg{flex-shrink:0}
+.equipment-photo-picker>span,.equipment-photo-filename{min-width:0;overflow-wrap:anywhere}
+.toast{width:max-content;min-width:0;max-width:calc(100vw - 32px);overflow-wrap:anywhere;bottom:24px}
+.notification-panel{width:min(290px,calc(100vw - 32px));max-height:60dvh;overflow:auto}
+@media(min-width:1600px){.equipment-grid,.request-product-grid{grid-template-columns:repeat(4,minmax(0,1fr))}.admin-app .content,.customer-content{padding-left:44px;padding-right:44px}.customer-rental-card{gap:24px}.auth-page .auth-form-wrap{padding-left:12%;padding-right:12%}}
+@media(min-width:701px) and (max-width:1100px){.admin-app .sidebar,.customer-sidebar{width:200px}.admin-app>main,.customer-shell>.customer-main{margin-left:200px}.admin-app .sidebar .brand,.customer-sidebar .brand{font-size:18px}.admin-app .content,.customer-content{padding-left:22px;padding-right:22px}.admin-app .page-heading h1,.customer-heading h1{font-size:25px}.admin-app .page-heading>.admin-heading-actions{flex-direction:row}.admin-app .page-heading>div:first-child{flex-basis:100%}.request-row{flex-wrap:wrap}.request-row-actions{flex-direction:row;align-items:center;flex-wrap:wrap;flex-basis:100%;justify-content:flex-end;border-top:1px solid #e8efdc;padding-top:12px}.request-row-actions>strong{margin-right:auto}.request-row-actions .request-primary{margin-top:0}.customer-rental-card{gap:12px}.customer-rental-info>span{line-height:1.8}.admin-insights{grid-template-columns:1fr}.admin-fleet-legend{flex-direction:row;justify-content:space-around}.admin-fleet-legend>div{gap:12px}.admin-donut-wrap{padding-top:20px}.customer-header-date{font-size:10px}.customer-content .customer-overview-tabs{gap:0 18px}.customer-overview-tabs button{min-height:44px}}
+@media(max-width:760px){
+ .auth-page .auth-form input{font-size:16px;min-height:48px;padding-top:13px;padding-bottom:13px}
+ .auth-page .auth-form label{font-size:13px}.auth-page .auth-form>p{font-size:13px;line-height:1.8}
+ .auth-page .auth-form .primary{min-height:48px;font-size:13px}.auth-page .auth-role{font-size:9px}
+ .auth-page .auth-register-prompt{font-size:12px!important}.auth-page .auth-form .auth-note{font-size:11px!important}
+ .auth-alternate{min-height:60px}.auth-alternate>span{font-size:12px}.auth-alternate small{font-size:11px}
+ .auth-page .auth-demo{min-height:44px;font-size:12px}.auth-page .auth-password button{top:10px;right:3px;min-width:44px;min-height:44px}
+ .auth-page .auth-email>svg{top:24px}.auth-page .password-help{font-size:11px}.auth-page .auth-error{font-size:12px}
+ .auth-page-footer{font-size:10px;flex-wrap:wrap;row-gap:8px}.auth-page .auth-form-wrap{min-height:100dvh}
+ .auth-page .auth-form{margin-top:45px;margin-bottom:35px}
+}
+@media(max-width:700px){
+ html{scrollbar-gutter:auto}
+ .admin-app,.customer-shell{min-height:100dvh}
+ .admin-app>.sidebar,.customer-sidebar{position:fixed;inset:auto 0 0;z-index:40;width:100%;height:auto;min-height:72px;max-height:none;overflow:visible;padding:5px max(6px,env(safe-area-inset-right)) calc(5px + env(safe-area-inset-bottom)) max(6px,env(safe-area-inset-left));display:flex;flex-direction:row;align-items:stretch;gap:0;background:#fbfcf8f5;backdrop-filter:blur(14px);border:0;border-top:1px solid #dfe7d3;box-shadow:0 -4px 20px #384e2010}
+ .admin-app .sidebar>.brand,.customer-sidebar>.brand,.admin-app .sidebar>.nav-label,.customer-sidebar>.nav-label{display:none}
+ .admin-app .sidebar nav,.customer-sidebar nav{display:flex;flex:1;align-items:stretch;min-width:0;gap:2px;margin:0;padding:0}
+ .admin-app .sidebar .nav-item,.customer-sidebar .nav-item{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;min-width:0;min-height:60px;padding:7px 2px;margin:0;border-radius:9px;font-size:9px;line-height:1.3;text-align:center;white-space:normal;color:#82956c;font-weight:500}
+ .admin-app .sidebar .nav-item svg,.customer-sidebar .nav-item svg{width:19px;height:19px;flex-shrink:0}
+ .admin-app .sidebar .nav-item.selected,.customer-sidebar .nav-item.selected{background:#e7eedb;color:#536e3c}
+ .customer-sidebar .nav-item>span{display:block;max-width:78px;font-size:10px;overflow-wrap:normal}
+ .admin-app .sidebar .nav-count,.customer-sidebar .nav-item>small{display:none}
+ .admin-app .sidebar-bottom,.customer-sidebar-foot{display:flex;flex-direction:row;align-items:stretch;justify-content:center;padding:0;margin:0 0 0 2px;flex-shrink:0}
+ .admin-app .sidebar .profile,.customer-sidebar .customer-identity{display:none}
+ .admin-app .sidebar .admin-logout,.customer-shell .customer-sidebar .customer-logout{display:flex;flex-direction:column;justify-content:center;align-items:center;width:49px;min-width:44px;min-height:60px;border:0;background:transparent;border-radius:9px;color:#82956c;font-size:9px;line-height:1.3;margin:0;padding:7px 2px;gap:6px;box-shadow:none}
+ .admin-app .sidebar .admin-logout svg,.customer-shell .customer-sidebar .customer-logout svg{width:19px;height:19px}
+ .admin-app>main,.customer-shell>.customer-main{margin-left:0;width:100%;padding-bottom:calc(86px + env(safe-area-inset-bottom))}
+ .admin-app>main>header,.customer-main>header{height:64px;padding:0 20px;gap:10px}.header-right{gap:5px}.admin-app .small-avatar{margin-left:4px}
+ .admin-app .content,.customer-content{padding:24px 20px 0}
+ .admin-app .page-heading,.customer-heading{gap:16px;margin-bottom:22px}.admin-app .page-heading>div:first-child,.customer-heading>div:first-child{flex:1;min-width:180px}
+ .admin-app .page-heading h1,.customer-heading h1{font-size:26px;line-height:1.35;max-width:none;letter-spacing:-.8px}
+ .admin-app .eyebrow,.customer-heading .eyebrow{font-size:9px;line-height:1.8;letter-spacing:1.2px}
+ .admin-app .page-heading p,.customer-heading p{font-size:12px;line-height:1.8}
+ .admin-heading-actions{display:flex;flex-direction:row;gap:12px;flex-basis:100%}
+ .admin-app .admin-heading-actions .admin-add-equipment-highlight,.admin-app .admin-heading-actions>.primary{min-height:44px;padding:11px 14px;font-size:12px;gap:7px}
+ .customer-heading>.outline{margin:0;min-height:44px;min-width:44px;font-size:0}.customer-heading>.outline svg{width:17px}
+ .admin-overview-bar{flex-wrap:wrap;row-gap:8px}.admin-overview-tabs{gap:18px}.admin-overview-tabs button{font-size:11px;min-height:44px;padding:10px 0}
+ .admin-period{min-height:40px;margin:0 0 8px;padding:8px 10px}.admin-period select{font-size:12px;max-width:none}.admin-period svg{width:15px}
+ .admin-stat-grid,.customer-stats{gap:12px;grid-template-columns:repeat(2,minmax(0,1fr))}.admin-stat,.customer-stats article{padding:17px 15px;border-radius:12px}
+ .admin-stat-top,.customer-stats article>span{font-size:12px;line-height:1.6}.admin-stat-top>div,.customer-stat-icon{width:28px;height:28px;border-radius:8px}
+ .admin-stat-top{align-items:flex-start}.customer-stat-icon{right:14px;top:16px}.customer-stats article>span{padding-right:28px;min-height:36px}
+ .admin-stat>strong,.customer-stats strong{font-size:clamp(22px,5vw,29px);line-height:1.5;overflow-wrap:anywhere;letter-spacing:-.5px}
+ .admin-stat>small,.customer-stats article>small{font-size:11px;line-height:1.7}
+ .admin-panel-heading h2,.customer-section-title h2,.request-section-heading h2,.admin-app .section-heading h2{font-size:17px;line-height:1.6}
+ .admin-kicker,.request-kicker,.customer-spotlight-top>span{font-size:9px;line-height:1.8;letter-spacing:1px}
+ .admin-trend,.admin-fleet,.admin-calendar,.customer-schedule{padding:21px;border-radius:13px}.admin-insights,.admin-bottom-insights,.customer-overview-grid{gap:18px}
+ .admin-chart{height:190px;gap:10px}.admin-chart-track{height:150px}.admin-chart-bars{gap:12px}.admin-chart-column{gap:13px}.admin-chart-column>small,.admin-chart-scale{font-size:10px}
+ .admin-chart-scale{min-width:40px}.admin-chart-total span{font-size:11px;max-width:160px}.admin-chart-note{font-size:10px;line-height:1.8;gap:8px}
+ .admin-donut strong{font-size:28px}.admin-donut span{font-size:11px}.admin-fleet-legend>div,.admin-fleet-legend b{font-size:11px}.admin-fleet-legend{gap:12px;flex-wrap:wrap}
+ .admin-panel-link{font-size:12px;min-height:44px}.admin-calendar-row{gap:13px;min-height:73px}.admin-calendar-row>span:nth-child(2){flex:1}
+ .admin-calendar-row>span:nth-child(2)>b{font-size:12px;white-space:normal;max-width:none;line-height:1.7;overflow-wrap:anywhere}.admin-calendar-row>span:nth-child(2)>small{font-size:11px}
+ .admin-date-tile{width:42px;height:47px}.admin-date-tile small{font-size:9px}.admin-schedule-empty{font-size:12px;line-height:1.8}
+ .admin-quick-start h2,.customer-spotlight h2{font-size:28px}.admin-quick-start p,.customer-spotlight>p{font-size:12px;line-height:1.9;max-width:340px}
+ .admin-app .admin-quick-start button,.admin-app .admin-quick-start .admin-add-equipment-highlight{font-size:12px;min-height:44px;padding:11px 13px}
+ .admin-quick-start>div:not(.admin-box-art){gap:12px}.customer-first-steps b{font-size:11px;line-height:1.7;max-width:105px}.customer-first-steps span{font-size:11px}
+ .spotlight-booking{flex-wrap:wrap;row-gap:16px}.spotlight-booking small{font-size:9px}.spotlight-booking strong{font-size:16px}.spotlight-booking button{min-height:44px;font-size:12px;padding:11px 14px}
+ .customer-section-title p,.request-section-heading p,.admin-app .section-heading p{font-size:11px;line-height:1.8}
+ .customer-event{min-height:76px}.customer-event b{font-size:12px}.customer-event span{font-size:11px;white-space:normal;max-width:none;line-height:1.7;overflow-wrap:anywhere}.customer-date-tile small{font-size:9px}.customer-date-tile b{font-size:18px}
+ .customer-schedule-empty p{font-size:13px}.customer-schedule-empty small{font-size:11px}
+ .admin-app .equipment-section,.admin-app .rentals-section,.customer-rental-section,.request-catalog,.request-list-section{padding:20px 16px;border-radius:13px;margin-top:20px}
+ .section-heading,.request-section-heading,.customer-section-title{row-gap:8px;align-items:flex-start}
+ .admin-app .text-button,.customer-shell .text-button,.request-text-button{font-size:11px;min-height:40px;white-space:normal;line-height:1.6}
+ .admin-app .inventory-tools{gap:12px}.admin-app .category-tabs{width:100%;padding:4px}.admin-app .category-tabs button{font-size:11px;min-height:40px;padding:9px 11px}
+ .admin-app .search-tools{width:100%;flex:1}.admin-app .search{flex:1;min-height:44px;padding:8px 12px}.admin-app .search input{width:100%;font-size:16px}
+ .admin-app .filter{width:44px;min-height:44px;flex-shrink:0}.admin-app .equipment-grid{gap:14px;grid-template-columns:repeat(2,minmax(0,1fr))}
+ .admin-app .equipment-info{padding:14px}.admin-app .equipment-info h3{font-size:14px;line-height:1.7;min-height:0}.admin-app .equipment-info p{font-size:11px;line-height:1.8}
+ .admin-app .equipment-image{height:170px}.admin-app .equipment-image>.badge{font-size:10px;padding:6px 8px;max-width:calc(100% - 58px);white-space:normal;line-height:1.6}
+ .admin-app .card-menu{min-width:40px;min-height:40px;top:8px;right:8px}.admin-app .image-category{font-size:10px}
+ .admin-app .equipment-footer{flex-wrap:wrap;gap:8px;row-gap:12px}.admin-app .equipment-footer>span{flex:1;min-width:0}.admin-app .equipment-footer b{font-size:14px;overflow-wrap:anywhere}.admin-app .equipment-footer small{font-size:11px}
+ .admin-app .equipment-footer button{width:44px;height:44px;min-width:44px;min-height:44px}.admin-app .equipment-footer .equipment-delete-button{margin:0}
+ .admin-app .table-scroll{border:0;overflow:visible;background:transparent}.admin-app table,.admin-app tbody{display:block;white-space:normal;width:100%}.admin-app thead{display:none}
+ .admin-app tbody{display:grid;gap:14px}.admin-app tbody tr{position:relative;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:15px 14px;padding:18px 15px;background:#fbfdf7;border:1px solid #e4ebd7;border-radius:10px}
+ .admin-app td{display:flex;flex-direction:column;gap:6px;min-width:0;padding:0;border:0;font-size:12px;line-height:1.8;white-space:normal;overflow-wrap:anywhere}
+ .admin-app td[data-label]:before{content:attr(data-label);font-size:10px;color:#a1af91;line-height:1.6}
+ .admin-app td.rental-id{grid-column:1 / -1;padding-right:44px;font-size:12px}.admin-app td.period-cell{font-size:12px;display:block;grid-column:1 / -1}.admin-app td.period-cell:before{display:block;margin-bottom:6px}
+ .admin-app td:nth-child(2),.admin-app td:nth-child(3){grid-column:1 / -1}.admin-app td .customer-cell{font-size:12px;line-height:1.8;min-width:0;overflow-wrap:anywhere}
+ .admin-app td:last-child{position:absolute;top:14px;right:12px}.admin-app .row-action{width:44px;height:44px;border:1px solid #e0e8d3;background:#f0f5e5;border-radius:7px}
+ .admin-app td .badge{font-size:11px;align-self:flex-start;white-space:normal;line-height:1.5}.admin-app .table-bottom{margin-top:15px;border-radius:8px;border:1px solid #e3ead7;font-size:10px;line-height:1.8;padding:12px}
+ .customer-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}.admin-app .customer-card{padding:20px}.admin-app .customer-card h2{font-size:16px}.admin-app .customer-card p{font-size:12px;line-height:1.8}.admin-app .customer-card .outline{font-size:12px;min-height:44px;white-space:normal}
+ .customer-overview-tabs{display:flex;gap:0 18px;flex-wrap:nowrap;overflow-x:auto;max-width:100%;overscroll-behavior-x:contain}.customer-overview-tabs>button{min-height:46px;font-size:12px;white-space:nowrap;padding:11px 0}
+ .customer-filters{width:100%;flex-wrap:nowrap;overflow-x:auto}.customer-filters button{font-size:12px;min-height:40px;padding:8px 12px;flex:0 0 auto}.customer-rental-tools .search{min-height:46px;width:100%}.customer-rental-tools .search input{font-size:16px}
+ .customer-rental-card{padding:18px 14px;gap:14px}.customer-rental-info>small{font-size:10px}.customer-rental-info h3{font-size:15px;line-height:1.7}.customer-rental-info>span{font-size:11px;gap:7px;line-height:1.8}.customer-gear-icon{width:48px;height:60px}
+ .customer-rental-price{flex-wrap:wrap;gap:12px}.customer-rental-price strong{font-size:16px}.customer-badge{font-size:10px;padding:6px 8px}.customer-detail-button{font-size:12px;padding:10px 13px;min-height:44px}
+ .request-catalog-tools{align-items:stretch}.request-catalog-tools>label:first-child{font-size:11px}.request-catalog-tools select{font-size:16px;min-height:46px;padding:10px}.request-search{min-height:46px}.request-search input{font-size:16px;width:100%}
+ .request-product-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.request-product-image{height:175px}.request-product-image>.request-state{font-size:10px;padding:6px 8px;max-width:calc(100% - 20px);top:10px;left:10px}.request-product-image>small{font-size:10px}
+ .request-product-info{padding:14px}.request-product-info h3{font-size:14px;line-height:1.7}.request-product-info>p{font-size:11px;line-height:1.8}.request-product-info b{font-size:14px}.request-product-info small{font-size:11px}
+ .request-product-info .request-primary{min-height:44px;width:100%;font-size:12px;padding:10px 12px;justify-content:space-between}.request-primary{font-size:12px;min-height:44px;padding:11px 14px;white-space:normal}
+ .request-status-filters{max-width:100%}.request-status-filters button{font-size:12px;min-height:40px;padding:8px 12px;flex-shrink:0}.request-row{padding:16px 13px;gap:13px}.request-row-image{width:52px;height:65px}.request-row-body small{font-size:10px;line-height:1.7}.request-row h3{font-size:15px;line-height:1.7}
+ .request-row p,.request-row .request-person,.request-row .request-customer-note,.request-row .request-review-note{font-size:12px;line-height:1.8}.request-row-body>div{gap:8px}.request-state{font-size:10px;padding:5px 8px}.request-row-actions>strong{font-size:17px}.request-row-actions .request-primary{font-size:12px;min-height:44px;margin-left:auto}.request-decline{min-height:44px;font-size:12px;padding:10px}.request-row-actions{gap:12px}
+ .request-empty,.customer-empty{padding:32px 18px}.request-empty h3,.customer-empty h2{font-size:16px;line-height:1.7}.request-empty p,.customer-empty p{font-size:12px;line-height:1.9}.request-success{font-size:12px;line-height:1.9;align-items:flex-start}.request-success>button{min-width:36px;min-height:36px}.request-success>svg{margin-top:4px}
+ .modal-backdrop,.request-backdrop,.logout-backdrop{padding:16px}.modal,.request-dialog,.logout-dialog{max-height:calc(100dvh - 32px);padding:28px 22px;border-radius:14px}
+ .modal h2,.request-dialog h2,.logout-dialog h2{font-size:23px;line-height:1.5}.modal p,.logout-dialog p{font-size:13px;line-height:1.9}.modal label,.request-dialog label{font-size:13px}.modal input,.modal select,.modal textarea,.request-dialog input,.request-dialog textarea,.request-dialog select{width:100%;font-size:16px;min-height:46px;padding:11px 12px;min-inline-size:0}
+ .modal .primary,.modal .outline,.modal .submit,.request-dialog .request-primary{font-size:13px;min-height:46px;padding:12px 14px}.admin-rental-actions .outline{font-size:13px;min-height:44px}.admin-rental-dates{font-size:12px;flex-wrap:wrap;gap:10px}
+ .request-dialog label>small{font-size:11px}.request-dialog .request-note{font-size:12px;line-height:1.8}.request-dialog .request-error,.request-dialog .request-success{font-size:12px;line-height:1.8}.request-dialog .request-selected-product b{font-size:14px}.request-selected-product span{font-size:12px}.request-quote span{font-size:13px}.request-quote strong{font-size:23px}.request-booked-dates,.request-booked-dates p{font-size:12px;line-height:1.8}.request-booked-dates summary{min-height:40px;padding:9px 0}.request-review-summary h3{font-size:16px}.request-review-summary p{font-size:12px}
+ .customer-detail-grid dt{font-size:12px}.customer-detail-grid dd{font-size:13px;line-height:1.8}.customer-detail-note p{font-size:12px}.customer-detail-grid{gap:22px 16px}.equipment-photo-picker{min-height:100px;padding:20px 14px}.equipment-photo-picker>span{font-size:13px}.equipment-photo-picker small{font-size:11px}.equipment-photo-filename{font-size:12px}.equipment-photo-upload .equipment-photo-error{font-size:12px}.equipment-photo-preview{height:auto;max-height:230px;object-fit:contain}
+ .logout-actions{gap:12px;flex-wrap:wrap}.logout-actions button{min-width:110px;min-height:46px;font-size:13px}.logout-kicker{font-size:9px}.logout-symbol{margin-bottom:20px}
+ .admin-app .settings-card{padding:22px}.settings-card label{font-size:13px}.settings-card input{font-size:16px;min-height:46px}.settings-card p{font-size:13px;line-height:1.9}.settings-card .primary{min-height:44px;font-size:13px}
+ .toast{bottom:calc(88px + env(safe-area-inset-bottom));font-size:13px;line-height:1.8;padding:12px 16px;z-index:250}.toast>svg{flex-shrink:0}
+ .admin-app footer,.customer-content footer{font-size:10px;line-height:1.8}.notification-panel{right:-35px;padding:20px;font-size:13px}.notification-panel p,.admin-app .notification-panel p{font-size:12px;line-height:1.8}
+ .count,.admin-app .count,.customer-shell .count{font-size:10px;line-height:1.8;display:inline-block;white-space:normal}
+}
+@media(max-width:480px){
+ .admin-app .content,.customer-content{padding:23px 16px 0}.admin-app>main>header,.customer-main>header{padding:0 16px}.customer-header-date{font-size:10px;gap:6px}.customer-main .breadcrumb{font-size:11px;gap:6px}
+ .admin-app .equipment-grid,.request-product-grid,.customer-grid{grid-template-columns:minmax(0,1fr)}.admin-app .equipment-image,.request-product-image{height:210px}.admin-app .equipment-info,.request-product-info{padding:16px}.request-product-info>div{align-items:center}.request-product-info .request-primary{width:auto;font-size:12px}.request-product-info h3,.admin-app .equipment-info h3{font-size:16px}.request-product-info p,.admin-app .equipment-info p{font-size:12px}.request-product-info b,.admin-app .equipment-footer b{font-size:16px}
+ .request-date-fields,.form-row{flex-direction:column;gap:0}.request-date-fields>label{width:100%}.request-dialog input[type=date],.modal input[type=date]{min-inline-size:0;width:100%}.customer-detail-grid{grid-template-columns:minmax(0,1fr)}.customer-detail-grid>div{display:flex;flex-direction:column;gap:6px}.customer-detail-grid dt{margin:0}.request-row-actions{justify-content:flex-start}.request-row-actions .request-primary{margin-left:0}.request-row-actions>strong{flex-basis:100%}
+ .admin-chart-bars{gap:8px;padding:0}.admin-chart-scale{min-width:35px;font-size:9px}.admin-chart-column>small{font-size:9px}.admin-trend{padding:18px}.admin-chart-total{flex-wrap:wrap}.admin-fleet-legend>div{font-size:10px}.admin-stat-grid,.customer-stats{gap:10px}.admin-stat,.customer-stats article{padding:15px 12px}.admin-stat-top,.customer-stats article>span{font-size:11px}.admin-stat>small,.customer-stats article>small{font-size:10px}.customer-stat-icon{right:11px;top:14px}.customer-stats strong{font-size:clamp(20px,5.5vw,26px)}
+ .request-status-filters{display:flex;width:100%}.request-status-filters button{font-size:11px;padding:8px 9px;flex:1}.request-row-image{width:43px;height:55px}.request-row-body{flex-basis:calc(100% - 60px)}.request-row p{flex-wrap:wrap}.request-section-heading .count{margin:4px 0 0}.customer-rental-card{row-gap:17px}.customer-rental-info{flex-basis:calc(100% - 65px)}.customer-rental-price{flex-basis:100%;padding-top:13px;border-top:1px solid #e4ecd8}.customer-detail-button{width:100%;justify-content:space-between}.customer-rental-price .customer-badge{margin-right:auto}
+ .admin-app .sidebar .nav-item{font-size:8px;line-height:1.4}.admin-app .sidebar .nav-item svg{width:18px;height:18px}.admin-app .sidebar .admin-logout{width:43px;min-width:40px;font-size:8px}.customer-sidebar .nav-item>span{font-size:9px;max-width:65px}.customer-shell .customer-sidebar .customer-logout{width:44px;font-size:9px}
+}
+@media(max-height:600px){.modal-backdrop,.request-backdrop,.logout-backdrop{align-items:flex-start}.modal,.request-dialog,.logout-dialog{margin:auto 0}.auth-page .auth-form{margin-top:30px;margin-bottom:25px}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;animation-duration:.01ms!important;transition-duration:.01ms!important}}

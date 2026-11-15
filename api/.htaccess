@@ -1,0 +1,10 @@
+<FilesMatch "^(config\..*\.php|create-(admin|customer)\.php)$">
+ Require all denied
+</FilesMatch>
+
+<Files migrate-roles.php>
+ Require all denied
+</Files>
+<FilesMatch "^(migrate-requests|requests)\.php$">
+ Require all denied
+</FilesMatch>

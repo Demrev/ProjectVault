@@ -1,0 +1,14 @@
+.logout-backdrop{position:fixed;inset:0;z-index:200;display:flex;align-items:center;justify-content:center;padding:22px;background:#24301d66;backdrop-filter:blur(5px)}
+.logout-dialog{position:relative;width:100%;max-width:420px;padding:32px;border:1px solid #e1e8d6;background:#fcfdf9;border-radius:18px;box-shadow:0 20px 70px #1d2b1930}
+.logout-close{position:absolute;top:17px;right:17px;padding:5px;color:#9ba98c}
+.logout-symbol{width:51px;height:51px;border-radius:13px;display:grid;place-items:center;background:#eaf0de;color:#829965;margin-bottom:24px}
+.logout-kicker{font-size:8px;letter-spacing:1.8px;color:#9eac8f}
+.logout-dialog h2{font:700 24px Manrope,sans-serif;letter-spacing:-.6px;color:#526744;margin:10px 0 12px}
+.logout-dialog p{font-size:12px;line-height:1.9;color:#8d9b80;margin:0}
+.logout-actions{display:flex;gap:12px;margin-top:28px}
+.logout-actions button{flex:1;border:1px solid #dfe7d3;background:#f6f8f0;color:#8b9c78;font-size:12px;font-weight:600;padding:12px;border-radius:8px}
+.logout-actions button:last-child{background:#3c4e2e;border-color:#3c4e2e;color:#f1f6e6}
+.logout-dialog button:focus-visible{outline:2px solid #94aa72;outline-offset:3px}
+.logout-dialog button:disabled{opacity:.6;cursor:wait}
+.logout-dialog .logout-error{padding:10px 12px;margin-top:15px;background:#fbefe9;border:1px solid #f0dcd0;border-radius:7px;color:#b3785f;font-size:11px}
+@media(max-width:500px){.logout-dialog{padding:28px 24px}.logout-dialog h2{font-size:22px}.logout-dialog p{font-size:11px}}
