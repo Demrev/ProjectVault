@@ -1,0 +1,91 @@
+﻿.theme-toggle {
+ display:inline-grid; place-items:center; flex:0 0 42px; width:42px; height:42px;
+ border-radius:50%; border:1px solid #dce6d9; background:#f3f7f0; color:#34553c;
+ padding:0; cursor:pointer;
+}
+.theme-toggle:hover {background:#e4efdd}
+.theme-toggle:focus-visible {outline:3px solid #82ab74;outline-offset:2px}
+.auth-topbar-label,.customer-header-date {margin-left:auto}
+.customer-main>header .theme-toggle {order:2;margin-left:14px}
+main>header .breadcrumb {min-width:0}
+main>header .breadcrumb b {white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+@media(max-width:600px) {
+ .customer-main>header .customer-header-date,.auth-topbar-label {display:none}
+ main>header .breadcrumb {font-size:0!important;gap:0!important}
+ main>header .breadcrumb svg {display:none}
+ main>header .breadcrumb b {font-size:13px}
+}
+
+/* Reveal the new theme with a single rolling wave. */
+::view-transition-old(root),::view-transition-new(root) {animation:none;mix-blend-mode:normal}
+@media(prefers-reduced-motion:no-preference) {
+ ::view-transition-new(root) {animation:theme-wave 620ms cubic-bezier(.42,0,.22,1) both}
+}
+@keyframes theme-wave {
+ from {clip-path:polygon(0 0,100% 0,100% -1%,90% -6%,80% -10%,70% -12%,60% -11%,50% -7%,40% -3%,30% -1%,20% -2%,10% -6%,0 -10%)}
+ 50% {clip-path:polygon(0 0,100% 0,100% 51%,90% 46%,80% 44%,70% 45%,60% 49%,50% 54%,40% 57%,30% 58%,20% 55%,10% 50%,0 46%)}
+ to {clip-path:polygon(0 0,100% 0,100% 113%,90% 110%,80% 105%,70% 102%,60% 101%,50% 103%,40% 107%,30% 112%,20% 114%,10% 113%,0 110%)}
+}
+
+:root[data-theme=dark] {
+ color-scheme:dark;
+ --base:#101915; --panel:#19251f; --raised:#24362d; --edge:#35483d;
+ --ink:#eff6ed; --sub:#afc3b6; --accent:#b2df9c;
+ background:var(--base);
+}
+:root[data-theme=dark] :is(.admin-app,.customer-shell,main,.auth-form-wrap,.logout-dialog,.workspace-menu) {
+ --workspace-ink:var(--ink); --workspace-muted:var(--sub); --workspace-line:var(--edge); --workspace-green:var(--accent);
+ color:var(--ink); background:var(--base);
+}
+:root[data-theme=dark] :is(main,.auth-form-wrap,.logout-dialog,.workspace-menu,.modal,.request-dialog) * {
+ border-color:var(--edge);
+}
+:root[data-theme=dark] body :is(main>header,.auth-form-wrap,.logout-dialog,.workspace-menu,.menu-title,
+ .admin-stat-grid,.admin-stat,.customer-stats,.customer-stats article,.dashboard-priorities,.admin-trend,.admin-fleet,.admin-calendar,
+ .customer-schedule,.dashboard-stock-panel,.equipment-section,.rentals-section,.request-catalog,.request-list-section,
+ .customer-rental-section,.equipment-card,.request-product,.asset-heading,.customer-rental-card,.work-list,.pay-summary>div,
+ .customer-card,.settings-card,.request-row,.table-scroll,tbody tr,td,.table-bottom,.notification-panel,.modal,.request-dialog,
+ .admin-donut>div,.customer-empty,.request-empty) {
+ background:var(--panel);color:var(--ink);border-color:var(--edge);
+}
+:root[data-theme=dark] body :is(main,.auth-form-wrap,.modal,.request-dialog,.logout-dialog,.workspace-menu) :is(h1,h2,h3,h4,strong,b,label,td,button,a,summary) {color:var(--ink)}
+:root[data-theme=dark] body :is(main,.auth-form-wrap,.modal,.request-dialog,.logout-dialog,.workspace-menu) :is(p,small,th,.breadcrumb,.eyebrow,.customer-header-date,.system-status,.auth-topbar-label,.auth-page-footer,.auth-portal-tabs a,.auth-register-prompt) {color:var(--sub)}
+:root[data-theme=dark] body :is(.theme-toggle,.count,.school-policy,.customer-spotlight,.admin-quick-start,.admin-date-tile,.customer-date-tile,
+ .dashboard-stat-icon,.customer-gear-icon,.customer-detail-note,.modal-icon,.logout-symbol,.request-dialog-icon,.request-selected-product,
+ .auth-security-details>div,.auth-account-type,.auth-portal-tabs,.dashboard-rental-filters,.dashboard-schedule-filters,.category-tabs,
+ .customer-filters,.request-status-filters,th,.pay-summary,.workspace-menu button small,.admin-chart-track>div) {
+ background:var(--raised);color:var(--accent);
+}
+:root[data-theme=dark] body :is(.admin-app,.customer-shell,.auth-page,.modal,.request-dialog,.logout-dialog) :is(input,textarea,select,.search,.request-search,.work-tools label,.outline,.admin-add-equipment-highlight,.admin-period,.filter,.card-menu,.customer-detail-button,.overview-equipment-open,.row-action) {
+ background:var(--base);color:var(--ink);border-color:#425c4c;
+}
+:root[data-theme=dark] body :is(input,textarea)::placeholder {color:#95a69b}
+:root[data-theme=dark] body :is(.admin-app,.customer-shell,.auth-page,.request-dialog,.modal) :is(.primary,.issue-unit,.spotlight-booking button) {
+ background:#3b714e;color:white;border-color:#528b64;
+}
+:root[data-theme=dark] body :is(.admin-app,.customer-shell,.auth-page,.workspace-menu) :is(:is(.dashboard-rental-filters,.dashboard-schedule-filters,.customer-filters,.request-status-filters) button.chosen,.category-tabs button.active,.auth-portal-tabs a[aria-current],.workspace-menu button[aria-current],.theme-toggle:hover,.outline:hover,.work-row:hover,.customer-event:hover,.admin-calendar-row:hover,.workspace-menu button:hover,.auth-password button:hover) {
+ background:#344f3d;color:#ddf8d4;
+}
+:root[data-theme=dark] body :is(.auth-brand b,.auth-register-prompt a,.auth-form h1 span,main .admin-overview-tabs button.chosen,main .customer-overview-tabs button.chosen) {color:var(--accent)}
+:root[data-theme=dark] .auth-background {filter:brightness(.57)}
+:root[data-theme=dark] .auth-brand img {background:#eef6e9;border-radius:9px}
+:root[data-theme=dark] body :is(main,.auth-form-wrap) button.theme-toggle {color:#ffdc90;border-color:var(--edge)}
+:root[data-theme=dark] body main :is(.admin-stat-top,.dashboard-stat-detail,.dashboard-event-type,.dashboard-scope-note,
+ .dashboard-stock-facts dt,.request-person span,.customer-cell,.customer-overview-tabs>span,.customer-stats article>span,
+ .customer-spotlight-top>span,.customer-event div>span,.customer-rental-info>span,.dashboard-customer-totals>span,
+ footer span,.admin-chart-total span,.admin-chart-note span,.admin-donut span,.admin-fleet-legend span) {color:var(--sub)}
+:root[data-theme=dark] main :is(.dashboard-stock-facts dd,.asset-category) {color:var(--accent)}
+:root[data-theme=dark] .auth-page .auth-register-prompt {color:var(--sub)!important}
+:root[data-theme=dark] body :is(.admin-app,.customer-shell,.logout-dialog) :is(.logout-actions button:first-child,.request-review-note,.avatar,.badge,.customer-badge,.request-state,.work-state) {
+ background:#294734;color:#c2efb5;
+}
+:root[data-theme=dark] body main :is(.badge,.customer-badge,.request-state,.work-state):is(.due-today,.maintenance,.attention,.pending,.reserved) {background:#493825;color:#ffd599}
+:root[data-theme=dark] body main :is(.badge,.customer-badge,.request-state):is(.overdue,.declined,.damaged) {background:#522f2e;color:#ffbcb4}
+:root[data-theme=dark] body main :is(.badge,.customer-badge):is(.returned,.upcoming,.rented) {background:#303e50;color:#c2dcff}
+:root[data-theme=dark] body .workspace-side {background:#15281f;border-color:var(--edge)}
+:root[data-theme=dark] body .workspace-side .nav-item {color:var(--sub)}
+:root[data-theme=dark] body .workspace-side .nav-item.selected {background:#34553d;color:#e1f8cd}
+:root[data-theme=dark] body .workspace-side .nav-item .nav-count {color:#e1f8cd;background:#426546}
+:root[data-theme=dark] body .primary:hover {background:#48865c}
+:root[data-theme=dark] body main :is(.admin-overview-tabs,.customer-overview-tabs) button.chosen {border-bottom-color:var(--accent)}
+:root[data-theme=dark] body main .dashboard-priorities>button b {background:var(--raised);color:var(--accent)}

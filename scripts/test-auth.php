@@ -23,6 +23,8 @@ function uploadPhoto($cookie,$equipmentId=null,$contents=null){
  return [(int)($status[1]??0),json_decode($result?:'null',true)];
 }
 try{
+ [$status]=requestApi('login-customer',['email'=>['invalid'],'password'=>'a password']);check($status===422,'Login rejects non-string email input');
+ [$status]=requestApi('login-admin',['email'=>'admin@example.invalid','password'=>['invalid']]);check($status===422,'Login rejects non-string password input');
  $registration=['name'=>'Registration check','email'=>"register-$suffix@example.invalid",'password'=>$password,'password_confirmation'=>$password,'role'=>'admin'];
  [$status]=requestApi('register-customer',array_merge($registration,['email'=>'invalid']));check($status===422,'Registration rejects invalid email');
  [$status]=requestApi('register-customer',array_merge($registration,['password'=>'short','password_confirmation'=>'short']));check($status===422,'Registration rejects short passwords');
@@ -36,7 +38,7 @@ try{
  [$status]=requestApi('dashboard',null,$registeredCookie);check($status===403,'Registered customer has no admin access');
  [$status]=requestApi('register-customer',$registration);check($status===409,'Duplicate registration is rejected');
  requestApi('logout',[],$registeredCookie);
- [$status,$data,$registeredCookie]=requestApi('login-customer',['email'=>$registration['email'],'password'=>$password]);check($status===200,'New customer can sign in after logout');requestApi('logout',[],$registeredCookie);
+ [$status,$data,$registeredCookie]=requestApi('login-customer',['email'=>'  '.strtoupper($registration['email']).'  ','password'=>$password]);check($status===200,'New customer can sign in with a normalized email after logout');requestApi('logout',[],$registeredCookie);
  foreach(['admin','customer','customer'] as $i=>$role){$q=$db->prepare('INSERT INTO users (name,email,password_hash,role) VALUES (?,?,?,?)');$q->execute(['Auth check '.$i,"auth-$suffix-$i@example.invalid",password_hash($password,PASSWORD_DEFAULT),$role]);$ids[]=(int)$db->lastInsertId();}
  for($i=1;$i<=2;$i++){$rid='TEST-'.$suffix.'-'.$i;$iv=random_bytes(12);$cipher=openssl_encrypt('Auth check '.$i,'aes-256-gcm',hex2bin($c['encryption_key']),OPENSSL_RAW_DATA,$iv,$tag);$q=$db->prepare("INSERT INTO rentals (id,customer,customer_user_id,initials,color,equipment,start,end,total,status) VALUES (?,?,?,'AC','purple','Test equipment','2026-11-14','2026-11-15',85,'Active')");$q->execute([$rid,base64_encode($iv.$tag.$cipher),$ids[$i]]);$rentalIds[]=$rid;}
  [$status]=requestApi('dashboard');check($status===401,'Anonymous admin access denied');
@@ -60,9 +62,9 @@ try{
  $imageResponse=file_get_contents('http://localhost'.$replacement['image']);check($imageResponse!==false&&strlen($imageResponse)>0,'Uploaded image can be served by XAMPP');
  [$status]=uploadPhoto($cookie,null,'<?php echo "not an image";');check($status===422,'Image upload rejects executable content despite PNG filename');
  [$status]=uploadPhoto('');check($status===401,'Anonymous image uploads are blocked');
- $booking=['customer'=>'Ignored client name','customer_user_id'=>$ids[1],'equipment'=>$equipmentName,'start'=>'2026-11-14','end'=>'2026-11-16','total'=>1,'initials'=>'AC'];
+ $booking=['customer'=>'Ignored client name','customer_user_id'=>$ids[1],'equipment'=>$createdEquipment['name'],'start'=>date('Y-m-d',strtotime('+3 days')),'end'=>date('Y-m-d',strtotime('+5 days')),'total'=>1,'initials'=>'AC'];
  [$status,$created]=requestApi('rentals',$booking,$cookie);if(isset($created['id']))$rentalIds[]=$created['id'];
- check($status===201&&$created['total']==170&&$created['customer']==='Auth check 1','Admin booking uses linked account and server-calculated price');
+ check($status===201&&$created['total']==0&&$created['customer']==='Auth check 1','Admin booking uses linked account and free borrowing');
  [$status]=requestApi('rentals',$booking,$cookie);check($status===409,'Overlapping connected booking is rejected');
  [$status,$data,$customerCookie]=requestApi('login-customer',['email'=>"auth-$suffix-1@example.invalid",'password'=>$password]);
  [$status]=uploadPhoto($customerCookie,$createdEquipment['id']);check($status===403,'Customers cannot replace equipment photos');

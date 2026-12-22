@@ -1,0 +1,87 @@
+Asset ID,Category,Equipment,Daily rate (PHP),Type
+PV-ICT-001,Computers & Accessories,Laptop,15,Paid rental
+PV-ICT-002,Computers & Accessories,Tablet,10,Paid rental
+PV-ICT-003,Computers & Accessories,Keyboard,0,Free borrowing
+PV-ICT-004,Computers & Accessories,Mouse,0,Free borrowing
+PV-ICT-005,Computers & Accessories,Laptop charger,0,Free borrowing
+PV-ICT-006,Computers & Accessories,USB flash drive,0,Free borrowing
+PV-ICT-007,Computers & Accessories,External hard drive,10,Paid rental
+PV-AUD-001,Audio Equipment,Wireless microphone,15,Paid rental
+PV-AUD-002,Audio Equipment,Wired microphone,5,Paid rental
+PV-AUD-003,Audio Equipment,Portable speaker,20,Paid rental
+PV-AUD-004,Audio Equipment,Amplifier,25,Paid rental
+PV-AUD-005,Audio Equipment,Audio mixer,30,Paid rental
+PV-AUD-006,Audio Equipment,Headphones,5,Paid rental
+PV-CAM-001,Video & Photography,DSLR camera,50,Paid rental
+PV-CAM-002,Video & Photography,Digital camera,25,Paid rental
+PV-CAM-003,Video & Photography,Video camera,40,Paid rental
+PV-CAM-004,Video & Photography,Tripod,5,Paid rental
+PV-CAM-005,Video & Photography,Camera lens,20,Paid rental
+PV-CAM-006,Video & Photography,Ring light,10,Paid rental
+PV-CAM-007,Video & Photography,Gimbal,25,Paid rental
+PV-AV-001,Presentation Equipment,LCD projector,35,Paid rental
+PV-AV-002,Presentation Equipment,Projector screen,10,Paid rental
+PV-AV-003,Presentation Equipment,Laser pointer,0,Free borrowing
+PV-AV-004,Presentation Equipment,Presentation remote,0,Free borrowing
+PV-AV-005,Presentation Equipment,HDMI cable,0,Free borrowing
+PV-AV-006,Presentation Equipment,VGA adapter,0,Free borrowing
+PV-NET-001,Networking Equipment,Wi-Fi router,10,Paid rental
+PV-NET-002,Networking Equipment,Network switch,10,Paid rental
+PV-NET-003,Networking Equipment,LAN cable,0,Free borrowing
+PV-NET-004,Networking Equipment,Cable tester,0,Free borrowing
+PV-NET-005,Networking Equipment,Crimping tool,0,Free borrowing
+PV-NET-006,Networking Equipment,USB Wi-Fi adapter,0,Free borrowing
+PV-ROB-001,Electronics & Robotics,Arduino kit,0,Free borrowing
+PV-ROB-002,Electronics & Robotics,Raspberry Pi,0,Free borrowing
+PV-ROB-003,Electronics & Robotics,Breadboard,0,Free borrowing
+PV-ROB-004,Electronics & Robotics,Multimeter,0,Free borrowing
+PV-ROB-005,Electronics & Robotics,Soldering iron,0,Free borrowing
+PV-ROB-006,Electronics & Robotics,Robotics kit,0,Free borrowing
+PV-LAB-001,Science & Laboratory,Microscope,0,Free borrowing
+PV-LAB-002,Science & Laboratory,Digital weighing scale,0,Free borrowing
+PV-LAB-003,Science & Laboratory,Thermometer,0,Free borrowing
+PV-LAB-004,Science & Laboratory,Beaker set,0,Free borrowing
+PV-LAB-005,Science & Laboratory,Test tube rack,0,Free borrowing
+PV-LAB-006,Science & Laboratory,Magnifying glass,0,Free borrowing
+PV-SPT-001,Sports Equipment,Basketball,0,Free borrowing
+PV-SPT-002,Sports Equipment,Volleyball,0,Free borrowing
+PV-SPT-003,Sports Equipment,Badminton racket,0,Free borrowing
+PV-SPT-004,Sports Equipment,Table tennis paddle,0,Free borrowing
+PV-SPT-005,Sports Equipment,Football,0,Free borrowing
+PV-SPT-006,Sports Equipment,Chess set,0,Free borrowing
+PV-SPT-007,Sports Equipment,Stopwatch,0,Free borrowing
+PV-MUS-001,Musical Instruments,Acoustic guitar,10,Paid rental
+PV-MUS-002,Musical Instruments,Electric guitar,20,Paid rental
+PV-MUS-003,Musical Instruments,Keyboard piano,25,Paid rental
+PV-MUS-004,Musical Instruments,Drum set,40,Paid rental
+PV-MUS-005,Musical Instruments,Ukulele,5,Paid rental
+PV-MUS-006,Musical Instruments,Music stand,0,Free borrowing
+PV-EVT-001,Event Equipment,Folding table,10,Paid rental
+PV-EVT-002,Event Equipment,Folding chair,5,Paid rental
+PV-EVT-003,Event Equipment,Canopy tent,50,Paid rental
+PV-EVT-004,Event Equipment,Podium,15,Paid rental
+PV-EVT-005,Event Equipment,Extension cord,0,Free borrowing
+PV-EVT-006,Event Equipment,Stage lights,30,Paid rental
+PV-ART-001,Arts & Design,Drawing tablet,15,Paid rental
+PV-ART-002,Arts & Design,Easel stand,0,Free borrowing
+PV-ART-003,Arts & Design,Cutting mat,0,Free borrowing
+PV-ART-004,Arts & Design,Drafting board,0,Free borrowing
+PV-ART-005,Arts & Design,Ruler set,0,Free borrowing
+PV-ART-006,Arts & Design,Lightbox,10,Paid rental
+PV-TLS-001,Tools & Maintenance,Screwdriver set,0,Free borrowing
+PV-TLS-002,Tools & Maintenance,Hammer,0,Free borrowing
+PV-TLS-003,Tools & Maintenance,Pliers,0,Free borrowing
+PV-TLS-004,Tools & Maintenance,Measuring tape,0,Free borrowing
+PV-TLS-005,Tools & Maintenance,Cordless drill,0,Free borrowing
+PV-TLS-006,Tools & Maintenance,Wrench set,0,Free borrowing
+PV-OFF-001,Office Equipment,Calculator,0,Free borrowing
+PV-OFF-002,Office Equipment,Stapler,0,Free borrowing
+PV-OFF-003,Office Equipment,Hole puncher,0,Free borrowing
+PV-OFF-004,Office Equipment,Laminator,10,Paid rental
+PV-OFF-005,Office Equipment,Paper cutter,0,Free borrowing
+PV-OFF-006,Office Equipment,Binding machine,10,Paid rental
+PV-LIB-001,Books & Learning Materials,Textbook,0,Free borrowing
+PV-LIB-002,Books & Learning Materials,Reference book,0,Free borrowing
+PV-LIB-003,Books & Learning Materials,Dictionary,0,Free borrowing
+PV-LIB-004,Books & Learning Materials,Engineering manual,0,Free borrowing
+PV-LIB-005,Books & Learning Materials,Educational kit,0,Free borrowing

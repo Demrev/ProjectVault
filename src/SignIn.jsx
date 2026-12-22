@@ -1,8 +1,26 @@
 import React,{useState} from 'react';
-import {ArrowRight,ArrowUpRight,Mail,ShieldCheck} from 'lucide-react';
+import {Mail,ShieldCheck,UserRound,AlertCircle,LoaderCircle} from 'lucide-react';
 import AuthLayout,{PasswordField} from './AuthLayout';
+
 export default function SignIn({role,onLogin}){
  const [error,setError]=useState(''),[busy,setBusy]=useState(false);
- async function login(e){e.preventDefault();setBusy(true);setError('');try{const r=await fetch('/ProjectVault/api/index.php?action=login-'+role,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(Object.fromEntries(new FormData(e.target)))});const d=await r.json();if(!r.ok)throw Error(d.error||'Unable to sign in. Please try again.');onLogin(d);}catch(e){setError(e.message)}finally{setBusy(false)}}
- return <AuthLayout role={role}><div className="auth-role"><ShieldCheck size={13}/>{role==='admin'?'ADMINISTRATOR ACCESS':'YOUR CUSTOMER WORKSPACE'}</div><h2>Welcome back<span>.</span></h2><p>{role==='admin'?'A great day to keep things moving. Sign in to your workspace.':'Good to see you again. Sign in to pick up where you left off.'}</p><form onSubmit={login} aria-label={role==='admin'?'Administrator sign in':'Customer sign in'}><label>Email address<div className="auth-email"><Mail size={17}/><input autoComplete="username" required type="email" name="email" placeholder={role==='admin'?'admin@projectvault.com':'you@example.com'}/></div></label><PasswordField placeholder="Enter your password"/>{error&&<p role="alert" className="auth-error">{error}</p>}<button disabled={busy} className="primary submit">{busy?'Signing in…':role==='admin'?'Sign in to workspace':'Sign in'}<ArrowRight size={17}/></button></form>{role==='customer'?<p className="auth-register-prompt">New to ProjectVault? <a href="#/register/customer">Create an account <ArrowUpRight size={13}/></a></p>:<p className="auth-note">Need access? Contact your workspace administrator.</p>}<div className="auth-divider"><span>LOOKING FOR A DIFFERENT SPACE?</span></div><a className="auth-alternate" href={'#/login/'+(role==='admin'?'customer':'admin')}><span>{role==='admin'?'I’m renting equipment':'I manage the workspace'}<small>{role==='admin'?'Go to customer sign in':'Go to admin sign in'}</small></span><ArrowUpRight size={18}/></a></AuthLayout>;
+ const admin=role==='admin';
+ async function login(event){
+  event.preventDefault();if(busy)return;setBusy(true);setError('');
+  const input=Object.fromEntries(new FormData(event.currentTarget));input.email=input.email.trim();
+  try{const response=await fetch('/ProjectVault/api/index.php?action=login-'+role,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(input)});const data=await response.json();if(!response.ok)throw Error(data.error||'Unable to sign in. Please try again.');onLogin(data);}catch(error){setError(error.message);}finally{setBusy(false);}
+ }
+ return <AuthLayout role={role}>
+  <h2>Welcome back<span>.</span></h2>
+  <p>{admin?'Sign in to manage equipment, requests, and borrowers.':'Sign in to view your loans and request equipment.'}</p>
+  <nav className="auth-portal-tabs" aria-label="Sign-in portal"><a href="#/login/customer" aria-current={!admin?'page':undefined}><UserRound size={16}/>Student / Faculty</a><a href="#/login/admin" aria-current={admin?'page':undefined}><ShieldCheck size={16}/>Administrator</a></nav>
+  <form onSubmit={login} aria-label={admin?'Administrator sign in':'Borrower sign in'} aria-busy={busy}>
+   <label>Email address<div className="auth-email"><Mail size={18}/><input autoComplete="username" required type="email" name="email" maxLength={190} placeholder={admin?'admin@projectvault.com':'you@example.com'}/></div></label>
+   <PasswordField placeholder="Enter your password"/>
+   {admin&&<p className="auth-access-note"><ShieldCheck size={15}/>Administrator accounts are provided by your workspace team.</p>}
+   {error&&<p role="alert" className="auth-error"><AlertCircle size={17}/>{error}</p>}
+   <button disabled={busy} className="primary submit" type="submit">{busy&&<LoaderCircle size={18} className="auth-button-spinner" aria-hidden="true"/>}{busy?'Signing in…':admin?'Sign in to workspace':'Sign in'}</button>
+  </form>
+  {!admin&&<p className="auth-register-prompt">New to ProjectVault? <a href="#/register/customer">Create an account</a></p>}
+ </AuthLayout>;
 }

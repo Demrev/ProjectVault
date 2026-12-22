@@ -1,0 +1,16 @@
+{
+  "Computers & Accessories": ["ICT",3,"Admin approval","Laptop","Tablet","Keyboard","Mouse","Laptop charger","USB flash drive","External hard drive"],
+  "Audio Equipment": ["AUD",3,"Admin approval","Wireless microphone","Wired microphone","Portable speaker","Amplifier","Audio mixer","Headphones"],
+  "Video & Photography": ["CAM",3,"Admin approval","DSLR camera","Digital camera","Video camera","Tripod","Camera lens","Ring light","Gimbal"],
+  "Presentation Equipment": ["AV",3,"Admin approval","LCD projector","Projector screen","Laser pointer","Presentation remote","HDMI cable","VGA adapter"],
+  "Networking Equipment": ["NET",3,"Admin approval","Wi-Fi router","Network switch","LAN cable","Cable tester","Crimping tool","USB Wi-Fi adapter"],
+  "Electronics & Robotics": ["ROB",0,"Faculty supervision","Arduino kit","Raspberry Pi","Breadboard","Multimeter","Soldering iron","Robotics kit"],
+  "Science & Laboratory": ["LAB",0,"Faculty supervision","Microscope","Digital weighing scale","Thermometer","Beaker set","Test tube rack","Magnifying glass"],
+  "Sports Equipment": ["SPT",1,"Standard","Basketball","Volleyball","Badminton racket","Table tennis paddle","Football","Chess set","Stopwatch"],
+  "Musical Instruments": ["MUS",3,"Admin approval","Acoustic guitar","Electric guitar","Keyboard piano","Drum set","Ukulele","Music stand"],
+  "Event Equipment": ["EVT",2,"Admin approval","Folding table","Folding chair","Canopy tent","Podium","Extension cord","Stage lights"],
+  "Arts & Design": ["ART",1,"Standard","Drawing tablet","Easel stand","Cutting mat","Drafting board","Ruler set","Lightbox"],
+  "Tools & Maintenance": ["TLS",0,"Faculty supervision","Screwdriver set","Hammer","Pliers","Measuring tape","Cordless drill","Wrench set"],
+  "Office Equipment": ["OFF",1,"Standard","Calculator","Stapler","Hole puncher","Laminator","Paper cutter","Binding machine"],
+  "Books & Learning Materials": ["LIB",14,"Standard","Textbook","Reference book","Dictionary","Engineering manual","Educational kit"]
+}

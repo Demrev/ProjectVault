@@ -19,7 +19,7 @@ try{
  [$status]=requestTest('request-rental',array_merge($input,['start'=>$today->modify('-1 day')->format('Y-m-d')]),$first);requestCheck($status===422,'Past pickup date rejected');
  [$status]=requestTest('request-rental',array_merge($input,['end'=>$start]),$first);requestCheck($status===422,'Zero-duration request rejected');
  [$status]=requestTest('request-rental',$input,$admin);requestCheck($status===403,'Only customers can send rental requests');
- [$status,$request]=requestTest('request-rental',$input,$first);requestCheck($status===201&&$request['status']==='Pending'&&$request['total']==170,'Customer request uses server quote and stays pending despite submitted status');
+ [$status,$request]=requestTest('request-rental',$input,$first);requestCheck($status===201&&$request['status']==='Pending'&&$request['total']==0,'Customer request uses no fee and stays pending despite submitted status');
  [$status]=requestTest('request-rental',$input,$first);requestCheck($status===409,'Duplicate pending request rejected');
  [$status,$workspace]=requestTest('customer-workspace',null,$first);$own=array_values(array_filter($workspace['requests'],fn($r)=>$r['id']===$request['id']));requestCheck(count($own)===1&&(int)$own[0]['customer_user_id']===$users[1],'Request belongs to signed-in customer, ignoring submitted owner');
  requestCheck(count(array_filter($workspace['rentals'],fn($r)=>$r['equipment']===$name))===0,'Pending request does not create or reserve a rental');
@@ -31,12 +31,29 @@ try{
  $q=$db->prepare('UPDATE equipment SET rate=999 WHERE id=?');$q->execute([$items[0]]);
  [$status,$approved]=requestTest('review-request',['id'=>$request['id'],'decision'=>'Approved','review_note'=>'Collect at the front desk'],$admin);requestCheck($status===200&&!empty($approved['rental_id']),'Admin approves request and creates linked rental');
  [$status]=requestTest('review-request',['id'=>$request['id'],'decision'=>'Approved'],$admin);requestCheck($status===409,'Repeated approval cannot create duplicate rental');
- [$status,$workspace]=requestTest('customer-workspace',null,$first);$rental=array_values(array_filter($workspace['rentals'],fn($r)=>$r['id']===$approved['rental_id']));requestCheck(count($rental)===1&&(float)$rental[0]['total']===170.0,'Customer receives approved rental at original quoted price');
+ [$status,$workspace]=requestTest('customer-workspace',null,$first);$rental=array_values(array_filter($workspace['rentals'],fn($r)=>$r['id']===$approved['rental_id']));requestCheck(count($rental)===1&&(float)$rental[0]['total']===0.0,'Customer receives approved rental without a fee');
  $approvedRequest=array_values(array_filter($workspace['requests'],fn($r)=>$r['id']===$request['id']));requestCheck($approvedRequest[0]['status']==='Approved'&&$approvedRequest[0]['review_note']==='Collect at the front desk','Customer sees approval and team response');
  [$status]=requestTest('review-request',['id'=>$competing['id'],'decision'=>'Approved'],$admin);requestCheck($status===409,'Approval rechecks availability and rejects conflicting request');
  [$status]=requestTest('request-rental',array_merge($input,['note'=>'New conflicting request']),$first);requestCheck($status===409,'New requests cannot overlap confirmed bookings');
  [$status,$declined]=requestTest('review-request',['id'=>$competing['id'],'decision'=>'Declined','review_note'=>'Equipment booked for these dates'],$admin);requestCheck($status===200&&$declined['rental_id']===null,'Admin can decline without creating a rental');
  [$status,$workspace]=requestTest('customer-workspace',null,$second);$declinedRequest=array_values(array_filter($workspace['requests'],fn($r)=>$r['id']===$competing['id']));requestCheck($declinedRequest[0]['status']==='Declined'&&count(array_filter($workspace['rentals'],fn($r)=>$r['equipment']===$name))===0,'Declined customer sees decision and receives no rental');
  $catalogItem=array_values(array_filter($workspace['equipment'],fn($e)=>(int)$e['id']===$items[0]));requestCheck($catalogItem[0]['booked_dates']===[['start'=>$start,'end'=>$end]],'Catalog exposes booked dates without other customer identities');
+ $asset=['name'=>'Microscope','category'=>'Science & Laboratory','asset_id'=>'PV-LAB-'.$tag,'serial_number'=>'Private test serial','storage_location'=>'Lab 1'];
+ [$status,$lab]=requestTest('equipment',$asset,$admin);
+ if(isset($lab['id']))$items[]=$lab['id'];
+ requestCheck($status===201&&$lab['storage_location']==='Lab 1','School asset registration');
+ [$status]=requestTest('equipment',$asset,$admin);requestCheck($status===409,'Asset identifiers must be unique');
+ $asset['id']=$lab['id'];$asset['service_state']='Damaged';
+ [$status]=requestTest('update-asset',$asset,$first);requestCheck($status===403,'Borrower cannot change service status');
+ [$status]=requestTest('update-asset',$asset,$admin);requestCheck($status===200,'Staff can mark equipment damaged');
+ $class=['equipment_id'=>$lab['id'],'start'=>$start,'end'=>$start];
+ [$status]=requestTest('request-rental',$class,$first);requestCheck($status===409,'Damaged items cannot be requested');
+ $asset['service_state']='Available';requestTest('update-asset',$asset,$admin);
+ [$status]=requestTest('request-rental',array_merge($class,['end'=>$end]),$first);requestCheck($status===422,'Class loan cannot span days');
+ [$status,$ticket]=requestTest('request-rental',$class,$first);requestCheck($status===201,'Class day request accepted');
+ $decision=['id'=>$ticket['id'],'decision'=>'Approved'];
+ [$status]=requestTest('review-request',$decision,$admin);requestCheck($status===422,'Class loan needs a faculty supervisor');
+ [$status]=requestTest('review-request',$decision+['supervisor'=>'Faculty test'],$admin);requestCheck($status===200,'Supervised school loan approved');
+ [$status]=requestTest('request-rental',$class,$second);requestCheck($status===409,'Same-day overlap rejected');
  foreach([$admin,$first,$second] as $cookie)requestTest('logout',[],$cookie);
-}finally{foreach($items as $id){$q=$db->prepare('DELETE FROM rental_requests WHERE equipment_id=?');$q->execute([$id]);}$q=$db->prepare('DELETE FROM rentals WHERE equipment=?');$q->execute([$name]);foreach($items as $id){$q=$db->prepare('DELETE FROM equipment WHERE id=?');$q->execute([$id]);}foreach($users as $id){$q=$db->prepare('DELETE FROM users WHERE id=?');$q->execute([$id]);}}
+}finally{foreach($items as $id){$q=$db->prepare('DELETE FROM rental_requests WHERE equipment_id=?');$q->execute([$id]);}$q=$db->prepare('DELETE FROM rentals WHERE equipment=?');$q->execute([$name]);if(isset($lab['name'])){$q=$db->prepare('DELETE FROM rentals WHERE equipment=?');$q->execute([$lab['name']]);}foreach($items as $id){$q=$db->prepare('DELETE FROM equipment WHERE id=?');$q->execute([$id]);}foreach($users as $id){$q=$db->prepare('DELETE FROM users WHERE id=?');$q->execute([$id]);}}

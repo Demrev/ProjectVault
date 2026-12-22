@@ -1,0 +1,130 @@
+/* Size workspace controls by usable panel width, including when the sidebar is collapsed. */
+.admin-app .content,.customer-content{container:workspace / inline-size;max-width:1640px;margin-inline:auto}
+.admin-app .page-heading,.customer-heading{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:16px;margin-bottom:20px}
+.admin-app .page-heading>.admin-heading-actions,.customer-heading-actions{display:flex;flex-direction:row;align-items:center;gap:10px;width:auto;margin:0}
+.admin-app .page-heading .admin-heading-actions button,.customer-heading .customer-heading-actions button,.work-tools button,.work-row button{min-height:44px;margin:0;justify-content:center;border-radius:8px}
+.admin-app .page-heading:not(:has(.admin-heading-actions)){grid-template-columns:minmax(0,1fr)}
+.admin-app .page-heading p:empty,.customer-heading p:empty{display:none}
+.admin-app .section-heading,.customer-section-title,.request-section-heading{align-items:center;gap:12px}
+.admin-app .section-heading button,.customer-section-title button,.request-section-heading button{min-height:44px;align-items:center}
+.admin-app .section-heading h2,.request-section-heading h2,.customer-section-title h2{line-height:1.4}
+.admin-app .section-heading .count,.request-section-heading .count{white-space:nowrap}
+.admin-app .equipment-section:not(.overview-inventory) .inventory-tools,.customer-shell .request-catalog-tools{
+ display:grid;align-items:end;grid-template-columns:minmax(200px,1fr) minmax(260px,1.5fr);gap:12px;margin:16px 0
+}
+.customer-shell .request-catalog-tools{grid-template-columns:minmax(0,1fr) 130px minmax(200px,1.1fr)}
+.customer-shell .request-catalog-tools>label:not(.request-search){display:grid;gap:6px;min-width:0;font-size:13px;font-weight:550;color:#39523c}
+.customer-shell .request-catalog-tools label select,.admin-app .inventory-tools .school-filter,
+.customer-shell .request-search,.admin-app main .search,.customer-rental-tools .search,.work-list .work-tools label{
+ width:100%;min-width:0;max-width:none;margin:0;height:44px;min-height:44px;background:#fff;border:1px solid #ccd9cb;border-radius:8px;padding:0 12px;color:#324b38;font-size:14px
+}
+.work-list .work-tools label{width:min(280px,100%)}
+.admin-app .inventory-tools .search-tools{display:grid;grid-template-columns:minmax(0,1fr) 44px;gap:8px;margin:0}
+.admin-app .inventory-tools .filter{width:44px;height:44px;margin:0}
+.admin-app main .search input,.customer-shell .request-search input,.customer-rental-tools .search input,.work-list .work-tools input{min-width:0;width:100%;height:100%;padding:0;margin:0;font-size:14px;color:#284532}
+.admin-app main .search input::placeholder,.customer-shell main input::placeholder{color:#657663}
+.admin-app main .search:focus-within,.customer-shell main :is(.request-search,.search):focus-within{outline:2px solid #517854}
+.admin-app .equipment-section:not(.overview-inventory) .equipment-grid,.customer-shell .request-product-grid{
+ grid-template-columns:repeat(auto-fill,minmax(min(100%,244px),1fr));gap:16px;align-items:stretch
+}
+.admin-app .equipment-section:not(.overview-inventory) .equipment-card,.customer-shell .request-product{display:flex;flex-direction:column;min-width:0;height:100%}
+.admin-app .equipment-section:not(.overview-inventory) .equipment-image,.customer-shell .request-product-image{height:136px;flex:none}
+.asset-heading{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:start;justify-items:start;gap:6px 8px;padding:14px 14px 10px;background:#fff}
+.asset-category{font-size:13px;font-weight:600;line-height:1.4;color:#294732;overflow-wrap:anywhere}
+.asset-heading :is(.badge,.request-state){grid-column:1;display:inline-flex;align-items:center;gap:6px;font-size:11px;font-weight:550;line-height:1.4;padding:4px 8px;border-radius:6px;white-space:normal}
+.asset-heading :is(.available,.approved){background:#eaf3e4;color:#345d31}
+.asset-heading :is(.pending,.reserved,.borrowed){background:#fff2dd;color:#774c17}
+.asset-heading .request-state::before{content:"";width:5px;height:5px;border-radius:50%;background:currentColor}
+.admin-app .asset-heading .card-menu{position:static;grid-column:2;grid-row:1/3;width:44px;height:44px;background:#f3f6ef;color:#3c573d;border-radius:8px}
+.admin-app .asset-heading .card-menu:hover{background:#e4eddd}
+.equipment-image>.equipment-art,.request-product-image>.equipment-art{padding:4px 10px}
+.admin-app .equipment-section:not(.overview-inventory) .equipment-info,.customer-shell .request-product-info{padding:14px;min-width:0;flex:1;display:flex;flex-direction:column}
+.admin-app .equipment-section:not(.overview-inventory) .equipment-footer{display:grid;grid-template-columns:44px 1fr;gap:8px;padding-top:10px}
+.admin-app .equipment-section:not(.overview-inventory) .equipment-footer>span{grid-column:1/-1}
+.admin-app .equipment-footer .equipment-delete-button{margin:0;width:44px;height:44px;color:#914930}
+.admin-app .equipment-footer .issue-unit{width:100%;height:44px;min-width:0;gap:6px;background:#365b3a;color:white;font-size:14px}
+.customer-shell .request-product-info>div{display:grid;grid-template-columns:minmax(0,1fr);gap:10px;padding-top:10px}
+.customer-shell .request-product-info>div>span{display:flex;align-items:center;justify-content:space-between;gap:6px;flex-wrap:wrap}
+.customer-shell .request-product-info>div small{font-size:12px;color:#50684d}
+.customer-shell .request-product-info .request-primary{justify-content:center;gap:8px;margin:0;font-size:14px}
+.admin-app .dashboard-rental-tools,.customer-shell .customer-rental-tools{display:grid;grid-template-columns:auto minmax(175px,310px);align-items:center;gap:12px;margin:16px 0}
+.dashboard-rental-filters,.customer-shell .customer-filters,.request-status-filters{display:flex;align-items:stretch;flex-wrap:wrap;gap:3px;padding:4px;min-width:0;max-width:100%;border-radius:9px;background:#edf2e9}
+.dashboard-rental-filters>button,.customer-shell .customer-filters button,.request-status-filters button{display:flex;align-items:center;justify-content:center;min-height:40px;flex:1 1 auto;padding:6px 10px;white-space:nowrap;font-size:13px;color:#385538;margin:0}
+.request-status-filters{width:fit-content;margin:14px 0}
+.request-row .request-row-actions{display:grid;grid-template-columns:repeat(2,minmax(100px,1fr));align-items:center;gap:8px;flex:none}
+.request-row .request-row-actions>strong,.request-row .request-row-actions>small{grid-column:1/-1;text-align:right;margin:0}
+.request-row .request-row-actions button{margin:0;justify-content:center;min-height:44px;width:100%;border-radius:7px;font-size:13px}
+.request-row .request-row-actions .request-decline{border:1px solid #dccbc2;color:#88402c}
+.work-list .pay-row{display:grid;grid-template-columns:minmax(0,1fr) auto 92px 145px;align-items:center}
+.pay-row .work-state{max-width:none;justify-self:center}
+.pay-row button{width:100%;margin:0;justify-content:center}
+@container workspace (max-width:810px){
+ .admin-app .dashboard-rental-tools,.customer-shell .customer-rental-tools{grid-template-columns:minmax(0,1fr)}
+ .customer-shell .request-catalog-tools{grid-template-columns:minmax(0,1fr) minmax(90px,30%)}
+ .customer-shell .request-search{grid-column:1/-1}
+ .request-row{flex-wrap:wrap}
+ .request-row .request-row-actions{flex-basis:100%;grid-template-columns:minmax(0,1fr) 110px 110px;border-top:1px solid #dfe8dc;padding-top:12px}
+ .request-row .request-row-actions>strong{grid-column:1;text-align:left}
+ .request-row .request-row-actions>small{display:none}
+ .work-list .pay-row{grid-template-columns:1fr auto auto}
+ .work-list .pay-row>span:first-child{grid-column:1/-1}
+ .admin-app .page-heading:has(.admin-add-equipment-highlight),.customer-heading:has(.ts-button){grid-template-columns:1fr}
+ .admin-app .page-heading .admin-heading-actions:has(.admin-add-equipment-highlight) button,.customer-heading-actions .ts-button{flex:1}
+ .customer-content .customer-overview-tabs{display:none}
+}
+@container workspace (max-width:610px){
+ .admin-app .page-heading,.customer-heading{gap:10px;margin-bottom:16px}
+ .admin-app .page-heading:has(.admin-heading-actions){grid-template-columns:minmax(0,1fr)}
+ .admin-app .page-heading .admin-heading-actions button{flex:1;min-width:0;white-space:normal;align-self:stretch}
+ .admin-app .equipment-section:not(.overview-inventory) .inventory-tools{grid-template-columns:minmax(0,1fr)}
+ .admin-app .section-heading,.customer-section-title,.request-section-heading{gap:6px;flex-wrap:wrap}
+ .admin-app .section-heading>div,.customer-section-title>div,.request-section-heading>div{flex:1 1 155px}
+ .customer-shell .request-catalog-tools,.admin-app .equipment-section:not(.overview-inventory) .inventory-tools{gap:10px;margin:12px 0}
+ .request-row .request-row-actions{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .request-row .request-row-actions>strong{grid-column:1/-1;font-size:15px}
+ .request-status-filters{width:100%}
+ .dashboard-rental-filters>button,.customer-shell .customer-filters button,.request-status-filters button{min-height:44px;font-size:12px;padding:6px}
+ .dashboard-rental-filters>button,.customer-shell .customer-filters button{flex:1 1 28%}
+ .customer-shell .request-catalog-tools label select,.admin-app main .search input,.customer-shell .request-search input,.customer-rental-tools .search input,.admin-app .inventory-tools .school-filter{font-size:16px}
+ .work-list .work-tools label{width:100%;flex-basis:100%;order:3}
+ .work-tools button{flex:1 0 auto}
+ .admin-app td .customer-cell .avatar{display:none}
+ .admin-app td .customer-cell{gap:0}
+ .admin-app .equipment-section:not(.overview-inventory) .equipment-image,.customer-shell .request-product-image{height:120px}
+ .admin-app .equipment-section:not(.overview-inventory) .equipment-grid,.customer-shell .request-product-grid{gap:12px}
+ .customer-heading-actions>.outline:only-child{font-size:0;width:44px;padding:0;gap:0}
+ .dashboard-schedule-filters button{padding-inline:5px;min-width:0}
+}
+@container workspace (max-width:410px){
+ .request-status-filters button{flex-basis:42%}
+ .work-list .pay-row{grid-template-columns:minmax(0,1fr) auto}
+ .work-list .pay-row button{grid-column:1/-1}
+ .work-list .pay-row .work-state{justify-self:end}
+ .pay-summary>div:first-child{flex-basis:100%}
+ .pay-summary>div{flex:1 1 40%;min-width:0}
+}
+@container workspace (min-width:336px) and (max-width:520px){
+ .admin-app .equipment-section:not(.overview-inventory) .equipment-footer{grid-template-columns:minmax(0,1fr) 44px 90px}
+ .admin-app .equipment-section:not(.overview-inventory) .equipment-footer>span{grid-column:1}
+ .admin-app .equipment-section:not(.overview-inventory) .equipment-delete-button{grid-column:2}
+}
+@container workspace (max-width:335px){
+ .admin-app .page-heading .admin-heading-actions button svg{display:none}
+ .admin-app .equipment-section:not(.overview-inventory) .equipment-footer{grid-template-columns:44px 1fr}
+ .admin-app .equipment-section:not(.overview-inventory) .equipment-footer>span{grid-column:1/-1}
+ .admin-app .equipment-section:not(.overview-inventory) .equipment-delete-button{grid-column:1}
+}
+.admin-app .dashboard-schedule-filters{display:grid;grid-template-columns:1fr 1.15fr 1fr}
+.admin-app .dashboard-schedule-filters button{min-width:0;white-space:normal;min-height:44px;justify-content:center;padding:6px 4px}
+.admin-app .page-heading .admin-heading-actions button,.work-list .work-tools button{min-height:44px;height:auto;line-height:1.3}
+.work-list .pay-row>span:first-child small{line-height:1.55}
+.work-list .pay-row button{font-size:13px;padding-inline:10px}
+@container workspace (max-width:410px){
+ .work-tools h2,.work-list .work-tools button{flex-basis:100%}
+ .work-list .work-tools button{order:4}
+ .admin-app .page-heading .admin-heading-actions button{font-size:12px}
+}
+@container workspace (max-width:540px){
+ .admin-app .admin-calendar .dashboard-schedule-filters button{font-size:12px}
+ .admin-app .equipment-section:not(.overview-inventory) .equipment-grid,.customer-shell .request-product-grid{grid-template-columns:minmax(0,1fr)}
+}

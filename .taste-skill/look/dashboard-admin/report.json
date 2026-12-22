@@ -1,0 +1,354 @@
+{
+ "format": "taste-look/1",
+ "kind": "dashboard",
+ "views": [
+  {
+   "height": 900,
+   "width": 1440,
+   "reduced": false,
+   "scroll": 2181,
+   "firstBytes": 1883036,
+   "samples": 150,
+   "shape": {
+    "heading": [
+     20,
+     12,
+     17,
+     4
+    ],
+    "media": null,
+    "action": [
+     21,
+     77,
+     43,
+     9
+    ],
+    "rhythm": [],
+    "tones": [
+     12,
+     29,
+     31,
+     31,
+     29,
+     31,
+     8,
+     29,
+     30,
+     31,
+     30,
+     30,
+     7,
+     30,
+     31,
+     31,
+     31,
+     31,
+     8,
+     30,
+     31,
+     31,
+     31,
+     31
+    ],
+    "accent": null
+   },
+   "controls": 53,
+   "findings": [
+    {
+     "level": "review",
+     "code": "contrast",
+     "where": "section:nth-of-type(3) > div:nth-of-type(2) > div:nth-of-type(1) > button:nth-of-type(2)",
+     "what": "Computed colors give 3.62:1 against the nearest solid surface. Inspect actual pixels, aim for 4.5:1."
+    },
+    {
+     "level": "review",
+     "code": "contrast",
+     "where": "section:nth-of-type(3) > div:nth-of-type(2) > div:nth-of-type(1) > button:nth-of-type(3)",
+     "what": "Computed colors give 3.62:1 against the nearest solid surface. Inspect actual pixels, aim for 4.5:1."
+    },
+    {
+     "level": "review",
+     "code": "contrast",
+     "where": "section:nth-of-type(3) > div:nth-of-type(2) > div:nth-of-type(1) > button:nth-of-type(4)",
+     "what": "Computed colors give 3.62:1 against the nearest solid surface. Inspect actual pixels, aim for 4.5:1."
+    },
+    {
+     "level": "review",
+     "code": "contrast",
+     "where": "section:nth-of-type(3) > div:nth-of-type(2) > div:nth-of-type(1) > button:nth-of-type(5)",
+     "what": "Computed colors give 3.62:1 against the nearest solid surface. Inspect actual pixels, aim for 4.5:1."
+    }
+   ],
+   "counts": {
+    "contrast": 11
+   },
+   "inspectMs": 1419,
+   "image": "desktop.jpg",
+   "frames": [
+    0,
+    545,
+    1091,
+    1636,
+    2181
+   ],
+   "elapsedMs": 1758
+  },
+  {
+   "height": 844,
+   "width": 390,
+   "reduced": false,
+   "scroll": 4300,
+   "firstBytes": 1883027,
+   "samples": 127,
+   "shape": {
+    "heading": [
+     4,
+     9,
+     92,
+     4
+    ],
+    "media": null,
+    "action": [
+     8,
+     89,
+     83,
+     13
+    ],
+    "rhythm": []
+   },
+   "controls": 47,
+   "findings": [
+    {
+     "level": "review",
+     "code": "contrast",
+     "where": "section:nth-of-type(3) > div:nth-of-type(2) > div:nth-of-type(1) > button:nth-of-type(2)",
+     "what": "Computed colors give 3.62:1 against the nearest solid surface. Inspect actual pixels, aim for 4.5:1."
+    },
+    {
+     "level": "review",
+     "code": "contrast",
+     "where": "section:nth-of-type(3) > div:nth-of-type(2) > div:nth-of-type(1) > button:nth-of-type(3)",
+     "what": "Computed colors give 3.62:1 against the nearest solid surface. Inspect actual pixels, aim for 4.5:1."
+    },
+    {
+     "level": "review",
+     "code": "contrast",
+     "where": "section:nth-of-type(3) > div:nth-of-type(2) > div:nth-of-type(1) > button:nth-of-type(4)",
+     "what": "Computed colors give 3.62:1 against the nearest solid surface. Inspect actual pixels, aim for 4.5:1."
+    },
+    {
+     "level": "review",
+     "code": "contrast",
+     "where": "section:nth-of-type(3) > div:nth-of-type(2) > div:nth-of-type(1) > button:nth-of-type(5)",
+     "what": "Computed colors give 3.62:1 against the nearest solid surface. Inspect actual pixels, aim for 4.5:1."
+    }
+   ],
+   "counts": {
+    "contrast": 10
+   },
+   "inspectMs": 1144,
+   "image": "phone.jpg",
+   "frames": [
+    0,
+    860,
+    1720,
+    2580,
+    3440,
+    4300
+   ],
+   "elapsedMs": 1436
+  },
+  {
+   "height": 768,
+   "width": 1024,
+   "reduced": false,
+   "scroll": 3109,
+   "firstBytes": 1883027,
+   "samples": 150,
+   "shape": {
+    "heading": [
+     22,
+     14,
+     75,
+     5
+    ],
+    "media": null,
+    "action": [
+     22,
+     60,
+     37,
+     19
+    ],
+    "rhythm": []
+   },
+   "controls": 53,
+   "findings": [
+    {
+     "level": "review",
+     "code": "contrast",
+     "where": "section:nth-of-type(3) > div:nth-of-type(2) > div:nth-of-type(1) > button:nth-of-type(2)",
+     "what": "Computed colors give 3.62:1 against the nearest solid surface. Inspect actual pixels, aim for 4.5:1."
+    },
+    {
+     "level": "review",
+     "code": "contrast",
+     "where": "section:nth-of-type(3) > div:nth-of-type(2) > div:nth-of-type(1) > button:nth-of-type(3)",
+     "what": "Computed colors give 3.62:1 against the nearest solid surface. Inspect actual pixels, aim for 4.5:1."
+    },
+    {
+     "level": "review",
+     "code": "contrast",
+     "where": "section:nth-of-type(3) > div:nth-of-type(2) > div:nth-of-type(1) > button:nth-of-type(4)",
+     "what": "Computed colors give 3.62:1 against the nearest solid surface. Inspect actual pixels, aim for 4.5:1."
+    },
+    {
+     "level": "review",
+     "code": "contrast",
+     "where": "section:nth-of-type(3) > div:nth-of-type(2) > div:nth-of-type(1) > button:nth-of-type(5)",
+     "what": "Computed colors give 3.62:1 against the nearest solid surface. Inspect actual pixels, aim for 4.5:1."
+    }
+   ],
+   "counts": {
+    "contrast": 11
+   },
+   "inspectMs": 1158,
+   "image": "1024x768.jpg",
+   "elapsedMs": 1210
+  },
+  {
+   "height": 1024,
+   "width": 768,
+   "reduced": false,
+   "scroll": 3047,
+   "firstBytes": 1883027,
+   "samples": 150,
+   "shape": {
+    "heading": [
+     29,
+     11,
+     66,
+     4
+    ],
+    "media": null,
+    "action": [
+     32,
+     90,
+     60,
+     8
+    ],
+    "rhythm": []
+   },
+   "controls": 52,
+   "findings": [
+    {
+     "level": "review",
+     "code": "contrast",
+     "where": "section:nth-of-type(3) > div:nth-of-type(2) > div:nth-of-type(1) > button:nth-of-type(2)",
+     "what": "Computed colors give 3.62:1 against the nearest solid surface. Inspect actual pixels, aim for 4.5:1."
+    },
+    {
+     "level": "review",
+     "code": "contrast",
+     "where": "section:nth-of-type(3) > div:nth-of-type(2) > div:nth-of-type(1) > button:nth-of-type(3)",
+     "what": "Computed colors give 3.62:1 against the nearest solid surface. Inspect actual pixels, aim for 4.5:1."
+    },
+    {
+     "level": "review",
+     "code": "contrast",
+     "where": "section:nth-of-type(3) > div:nth-of-type(2) > div:nth-of-type(1) > button:nth-of-type(4)",
+     "what": "Computed colors give 3.62:1 against the nearest solid surface. Inspect actual pixels, aim for 4.5:1."
+    },
+    {
+     "level": "review",
+     "code": "contrast",
+     "where": "section:nth-of-type(3) > div:nth-of-type(2) > div:nth-of-type(1) > button:nth-of-type(5)",
+     "what": "Computed colors give 3.62:1 against the nearest solid surface. Inspect actual pixels, aim for 4.5:1."
+    }
+   ],
+   "counts": {
+    "contrast": 11
+   },
+   "inspectMs": 1155,
+   "image": "768x1024.jpg",
+   "elapsedMs": 1237
+  },
+  {
+   "height": 720,
+   "width": 320,
+   "reduced": true,
+   "scroll": 4605,
+   "firstBytes": 1883027,
+   "samples": 127,
+   "shape": {
+    "heading": [
+     5,
+     10,
+     90,
+     4
+    ],
+    "media": null,
+    "action": [
+     5,
+     56,
+     89,
+     11
+    ],
+    "rhythm": []
+   },
+   "controls": 47,
+   "findings": [
+    {
+     "level": "review",
+     "code": "contrast",
+     "where": "section:nth-of-type(3) > div:nth-of-type(2) > div:nth-of-type(1) > button:nth-of-type(2)",
+     "what": "Computed colors give 3.62:1 against the nearest solid surface. Inspect actual pixels, aim for 4.5:1."
+    },
+    {
+     "level": "review",
+     "code": "contrast",
+     "where": "section:nth-of-type(3) > div:nth-of-type(2) > div:nth-of-type(1) > button:nth-of-type(3)",
+     "what": "Computed colors give 3.62:1 against the nearest solid surface. Inspect actual pixels, aim for 4.5:1."
+    },
+    {
+     "level": "review",
+     "code": "contrast",
+     "where": "section:nth-of-type(3) > div:nth-of-type(2) > div:nth-of-type(1) > button:nth-of-type(4)",
+     "what": "Computed colors give 3.62:1 against the nearest solid surface. Inspect actual pixels, aim for 4.5:1."
+    },
+    {
+     "level": "review",
+     "code": "contrast",
+     "where": "section:nth-of-type(3) > div:nth-of-type(2) > div:nth-of-type(1) > button:nth-of-type(5)",
+     "what": "Computed colors give 3.62:1 against the nearest solid surface. Inspect actual pixels, aim for 4.5:1."
+    }
+   ],
+   "counts": {
+    "contrast": 10
+   },
+   "inspectMs": 1231,
+   "image": "320x720.jpg",
+   "reflow": [
+    {
+     "standard": 16,
+     "root": 13,
+     "extra": 0
+    },
+    {
+     "standard": 20,
+     "root": 13,
+     "extra": 0
+    },
+    {
+     "standard": 32,
+     "root": 13,
+     "extra": 0
+    }
+   ],
+   "elapsedMs": 1468
+  }
+ ],
+ "readyMs": 680,
+ "sampledMs": 7791,
+ "elapsedMs": 8462,
+ "overview": "overview.jpg"
+}

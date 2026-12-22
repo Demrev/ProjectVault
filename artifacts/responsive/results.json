@@ -12,7 +12,7 @@
     "passed": true
   },
   {
-    "name": "Customer registration",
+    "name": "Borrower registration",
     "width": 320,
     "height": 568,
     "passed": true
@@ -24,13 +24,19 @@
     "passed": true
   },
   {
+    "name": "admin mobile menu",
+    "width": 320,
+    "height": 568,
+    "passed": true
+  },
+  {
     "name": "Admin Equipment",
     "width": 320,
     "height": 568,
     "passed": true
   },
   {
-    "name": "Admin Rentals",
+    "name": "Admin Loans",
     "width": 320,
     "height": 568,
     "passed": true
@@ -42,13 +48,19 @@
     "passed": true
   },
   {
-    "name": "Admin Customers",
+    "name": "Admin Borrowers",
     "width": 320,
     "height": 568,
     "passed": true
   },
   {
     "name": "Admin Reports",
+    "width": 320,
+    "height": 568,
+    "passed": true
+  },
+  {
+    "name": "Admin workspace settings",
     "width": 320,
     "height": 568,
     "passed": true
@@ -84,6 +96,84 @@
     "passed": true
   },
   {
+    "name": "admin Categories",
+    "width": 320,
+    "height": 568,
+    "passed": true
+  },
+  {
+    "name": "admin Returns",
+    "width": 320,
+    "height": 568,
+    "passed": true
+  },
+  {
+    "name": "admin Overdue",
+    "width": 320,
+    "height": 568,
+    "passed": true
+  },
+  {
+    "name": "admin Reservations",
+    "width": 320,
+    "height": 568,
+    "passed": true
+  },
+  {
+    "name": "admin Users",
+    "width": 320,
+    "height": 568,
+    "passed": true
+  },
+  {
+    "name": "Add user dialog",
+    "width": 320,
+    "height": 568,
+    "passed": true
+  },
+  {
+    "name": "admin Maintenance",
+    "width": 320,
+    "height": 568,
+    "passed": true
+  },
+  {
+    "name": "admin Payments",
+    "width": 320,
+    "height": 568,
+    "passed": true
+  },
+  {
+    "name": "Payment instructions",
+    "width": 320,
+    "height": 568,
+    "passed": true
+  },
+  {
+    "name": "admin Transactions",
+    "width": 320,
+    "height": 568,
+    "passed": true
+  },
+  {
+    "name": "admin Revenue reports",
+    "width": 320,
+    "height": 568,
+    "passed": true
+  },
+  {
+    "name": "admin Activity logs",
+    "width": 320,
+    "height": 568,
+    "passed": true
+  },
+  {
+    "name": "admin Settings",
+    "width": 320,
+    "height": 568,
+    "passed": true
+  },
+  {
     "name": "admin logout confirmation",
     "width": 320,
     "height": 568,
@@ -91,6 +181,12 @@
   },
   {
     "name": "customer overview",
+    "width": 320,
+    "height": 568,
+    "passed": true
+  },
+  {
+    "name": "customer mobile menu",
     "width": 320,
     "height": 568,
     "passed": true
@@ -108,19 +204,61 @@
     "passed": true
   },
   {
-    "name": "Customer My rentals",
+    "name": "Customer My loans",
     "width": 320,
     "height": 568,
     "passed": true
   },
   {
-    "name": "Customer rental details",
+    "name": "Customer loan details",
     "width": 320,
     "height": 568,
     "passed": true
   },
   {
     "name": "Customer request form",
+    "width": 320,
+    "height": 568,
+    "passed": true
+  },
+  {
+    "name": "customer My reservations",
+    "width": 320,
+    "height": 568,
+    "passed": true
+  },
+  {
+    "name": "customer Borrowing history",
+    "width": 320,
+    "height": 568,
+    "passed": true
+  },
+  {
+    "name": "customer Notifications",
+    "width": 320,
+    "height": 568,
+    "passed": true
+  },
+  {
+    "name": "customer My payments",
+    "width": 320,
+    "height": 568,
+    "passed": true
+  },
+  {
+    "name": "customer Payment history",
+    "width": 320,
+    "height": 568,
+    "passed": true
+  },
+  {
+    "name": "customer Borrowing guidelines",
+    "width": 320,
+    "height": 568,
+    "passed": true
+  },
+  {
+    "name": "customer Profile & settings",
     "width": 320,
     "height": 568,
     "passed": true
@@ -144,7 +282,7 @@
     "passed": true
   },
   {
-    "name": "Customer registration",
+    "name": "Borrower registration",
     "width": 375,
     "height": 812,
     "passed": true
@@ -156,13 +294,19 @@
     "passed": true
   },
   {
+    "name": "admin mobile menu",
+    "width": 375,
+    "height": 812,
+    "passed": true
+  },
+  {
     "name": "Admin Equipment",
     "width": 375,
     "height": 812,
     "passed": true
   },
   {
-    "name": "Admin Rentals",
+    "name": "Admin Loans",
     "width": 375,
     "height": 812,
     "passed": true
@@ -174,13 +318,19 @@
     "passed": true
   },
   {
-    "name": "Admin Customers",
+    "name": "Admin Borrowers",
     "width": 375,
     "height": 812,
     "passed": true
   },
   {
     "name": "Admin Reports",
+    "width": 375,
+    "height": 812,
+    "passed": true
+  },
+  {
+    "name": "Admin workspace settings",
     "width": 375,
     "height": 812,
     "passed": true
@@ -216,6 +366,84 @@
     "passed": true
   },
   {
+    "name": "admin Categories",
+    "width": 375,
+    "height": 812,
+    "passed": true
+  },
+  {
+    "name": "admin Returns",
+    "width": 375,
+    "height": 812,
+    "passed": true
+  },
+  {
+    "name": "admin Overdue",
+    "width": 375,
+    "height": 812,
+    "passed": true
+  },
+  {
+    "name": "admin Reservations",
+    "width": 375,
+    "height": 812,
+    "passed": true
+  },
+  {
+    "name": "admin Users",
+    "width": 375,
+    "height": 812,
+    "passed": true
+  },
+  {
+    "name": "Add user dialog",
+    "width": 375,
+    "height": 812,
+    "passed": true
+  },
+  {
+    "name": "admin Maintenance",
+    "width": 375,
+    "height": 812,
+    "passed": true
+  },
+  {
+    "name": "admin Payments",
+    "width": 375,
+    "height": 812,
+    "passed": true
+  },
+  {
+    "name": "Payment instructions",
+    "width": 375,
+    "height": 812,
+    "passed": true
+  },
+  {
+    "name": "admin Transactions",
+    "width": 375,
+    "height": 812,
+    "passed": true
+  },
+  {
+    "name": "admin Revenue reports",
+    "width": 375,
+    "height": 812,
+    "passed": true
+  },
+  {
+    "name": "admin Activity logs",
+    "width": 375,
+    "height": 812,
+    "passed": true
+  },
+  {
+    "name": "admin Settings",
+    "width": 375,
+    "height": 812,
+    "passed": true
+  },
+  {
     "name": "admin logout confirmation",
     "width": 375,
     "height": 812,
@@ -223,6 +451,12 @@
   },
   {
     "name": "customer overview",
+    "width": 375,
+    "height": 812,
+    "passed": true
+  },
+  {
+    "name": "customer mobile menu",
     "width": 375,
     "height": 812,
     "passed": true
@@ -240,19 +474,61 @@
     "passed": true
   },
   {
-    "name": "Customer My rentals",
+    "name": "Customer My loans",
     "width": 375,
     "height": 812,
     "passed": true
   },
   {
-    "name": "Customer rental details",
+    "name": "Customer loan details",
     "width": 375,
     "height": 812,
     "passed": true
   },
   {
     "name": "Customer request form",
+    "width": 375,
+    "height": 812,
+    "passed": true
+  },
+  {
+    "name": "customer My reservations",
+    "width": 375,
+    "height": 812,
+    "passed": true
+  },
+  {
+    "name": "customer Borrowing history",
+    "width": 375,
+    "height": 812,
+    "passed": true
+  },
+  {
+    "name": "customer Notifications",
+    "width": 375,
+    "height": 812,
+    "passed": true
+  },
+  {
+    "name": "customer My payments",
+    "width": 375,
+    "height": 812,
+    "passed": true
+  },
+  {
+    "name": "customer Payment history",
+    "width": 375,
+    "height": 812,
+    "passed": true
+  },
+  {
+    "name": "customer Borrowing guidelines",
+    "width": 375,
+    "height": 812,
+    "passed": true
+  },
+  {
+    "name": "customer Profile & settings",
     "width": 375,
     "height": 812,
     "passed": true
@@ -276,7 +552,7 @@
     "passed": true
   },
   {
-    "name": "Customer registration",
+    "name": "Borrower registration",
     "width": 768,
     "height": 1024,
     "passed": true
@@ -294,7 +570,7 @@
     "passed": true
   },
   {
-    "name": "Admin Rentals",
+    "name": "Admin Loans",
     "width": 768,
     "height": 1024,
     "passed": true
@@ -306,7 +582,7 @@
     "passed": true
   },
   {
-    "name": "Admin Customers",
+    "name": "Admin Borrowers",
     "width": 768,
     "height": 1024,
     "passed": true
@@ -354,6 +630,84 @@
     "passed": true
   },
   {
+    "name": "admin Categories",
+    "width": 768,
+    "height": 1024,
+    "passed": true
+  },
+  {
+    "name": "admin Returns",
+    "width": 768,
+    "height": 1024,
+    "passed": true
+  },
+  {
+    "name": "admin Overdue",
+    "width": 768,
+    "height": 1024,
+    "passed": true
+  },
+  {
+    "name": "admin Reservations",
+    "width": 768,
+    "height": 1024,
+    "passed": true
+  },
+  {
+    "name": "admin Users",
+    "width": 768,
+    "height": 1024,
+    "passed": true
+  },
+  {
+    "name": "Add user dialog",
+    "width": 768,
+    "height": 1024,
+    "passed": true
+  },
+  {
+    "name": "admin Maintenance",
+    "width": 768,
+    "height": 1024,
+    "passed": true
+  },
+  {
+    "name": "admin Payments",
+    "width": 768,
+    "height": 1024,
+    "passed": true
+  },
+  {
+    "name": "Payment instructions",
+    "width": 768,
+    "height": 1024,
+    "passed": true
+  },
+  {
+    "name": "admin Transactions",
+    "width": 768,
+    "height": 1024,
+    "passed": true
+  },
+  {
+    "name": "admin Revenue reports",
+    "width": 768,
+    "height": 1024,
+    "passed": true
+  },
+  {
+    "name": "admin Activity logs",
+    "width": 768,
+    "height": 1024,
+    "passed": true
+  },
+  {
+    "name": "admin Settings",
+    "width": 768,
+    "height": 1024,
+    "passed": true
+  },
+  {
     "name": "admin logout confirmation",
     "width": 768,
     "height": 1024,
@@ -378,19 +732,61 @@
     "passed": true
   },
   {
-    "name": "Customer My rentals",
+    "name": "Customer My loans",
     "width": 768,
     "height": 1024,
     "passed": true
   },
   {
-    "name": "Customer rental details",
+    "name": "Customer loan details",
     "width": 768,
     "height": 1024,
     "passed": true
   },
   {
     "name": "Customer request form",
+    "width": 768,
+    "height": 1024,
+    "passed": true
+  },
+  {
+    "name": "customer My reservations",
+    "width": 768,
+    "height": 1024,
+    "passed": true
+  },
+  {
+    "name": "customer Borrowing history",
+    "width": 768,
+    "height": 1024,
+    "passed": true
+  },
+  {
+    "name": "customer Notifications",
+    "width": 768,
+    "height": 1024,
+    "passed": true
+  },
+  {
+    "name": "customer My payments",
+    "width": 768,
+    "height": 1024,
+    "passed": true
+  },
+  {
+    "name": "customer Payment history",
+    "width": 768,
+    "height": 1024,
+    "passed": true
+  },
+  {
+    "name": "customer Borrowing guidelines",
+    "width": 768,
+    "height": 1024,
+    "passed": true
+  },
+  {
+    "name": "customer Profile & settings",
     "width": 768,
     "height": 1024,
     "passed": true
@@ -414,7 +810,7 @@
     "passed": true
   },
   {
-    "name": "Customer registration",
+    "name": "Borrower registration",
     "width": 844,
     "height": 390,
     "passed": true
@@ -426,13 +822,19 @@
     "passed": true
   },
   {
+    "name": "admin mobile menu",
+    "width": 844,
+    "height": 390,
+    "passed": true
+  },
+  {
     "name": "Admin Equipment",
     "width": 844,
     "height": 390,
     "passed": true
   },
   {
-    "name": "Admin Rentals",
+    "name": "Admin Loans",
     "width": 844,
     "height": 390,
     "passed": true
@@ -444,7 +846,7 @@
     "passed": true
   },
   {
-    "name": "Admin Customers",
+    "name": "Admin Borrowers",
     "width": 844,
     "height": 390,
     "passed": true
@@ -492,6 +894,84 @@
     "passed": true
   },
   {
+    "name": "admin Categories",
+    "width": 844,
+    "height": 390,
+    "passed": true
+  },
+  {
+    "name": "admin Returns",
+    "width": 844,
+    "height": 390,
+    "passed": true
+  },
+  {
+    "name": "admin Overdue",
+    "width": 844,
+    "height": 390,
+    "passed": true
+  },
+  {
+    "name": "admin Reservations",
+    "width": 844,
+    "height": 390,
+    "passed": true
+  },
+  {
+    "name": "admin Users",
+    "width": 844,
+    "height": 390,
+    "passed": true
+  },
+  {
+    "name": "Add user dialog",
+    "width": 844,
+    "height": 390,
+    "passed": true
+  },
+  {
+    "name": "admin Maintenance",
+    "width": 844,
+    "height": 390,
+    "passed": true
+  },
+  {
+    "name": "admin Payments",
+    "width": 844,
+    "height": 390,
+    "passed": true
+  },
+  {
+    "name": "Payment instructions",
+    "width": 844,
+    "height": 390,
+    "passed": true
+  },
+  {
+    "name": "admin Transactions",
+    "width": 844,
+    "height": 390,
+    "passed": true
+  },
+  {
+    "name": "admin Revenue reports",
+    "width": 844,
+    "height": 390,
+    "passed": true
+  },
+  {
+    "name": "admin Activity logs",
+    "width": 844,
+    "height": 390,
+    "passed": true
+  },
+  {
+    "name": "admin Settings",
+    "width": 844,
+    "height": 390,
+    "passed": true
+  },
+  {
     "name": "admin logout confirmation",
     "width": 844,
     "height": 390,
@@ -499,6 +979,12 @@
   },
   {
     "name": "customer overview",
+    "width": 844,
+    "height": 390,
+    "passed": true
+  },
+  {
+    "name": "customer mobile menu",
     "width": 844,
     "height": 390,
     "passed": true
@@ -516,19 +1002,61 @@
     "passed": true
   },
   {
-    "name": "Customer My rentals",
+    "name": "Customer My loans",
     "width": 844,
     "height": 390,
     "passed": true
   },
   {
-    "name": "Customer rental details",
+    "name": "Customer loan details",
     "width": 844,
     "height": 390,
     "passed": true
   },
   {
     "name": "Customer request form",
+    "width": 844,
+    "height": 390,
+    "passed": true
+  },
+  {
+    "name": "customer My reservations",
+    "width": 844,
+    "height": 390,
+    "passed": true
+  },
+  {
+    "name": "customer Borrowing history",
+    "width": 844,
+    "height": 390,
+    "passed": true
+  },
+  {
+    "name": "customer Notifications",
+    "width": 844,
+    "height": 390,
+    "passed": true
+  },
+  {
+    "name": "customer My payments",
+    "width": 844,
+    "height": 390,
+    "passed": true
+  },
+  {
+    "name": "customer Payment history",
+    "width": 844,
+    "height": 390,
+    "passed": true
+  },
+  {
+    "name": "customer Borrowing guidelines",
+    "width": 844,
+    "height": 390,
+    "passed": true
+  },
+  {
+    "name": "customer Profile & settings",
     "width": 844,
     "height": 390,
     "passed": true
@@ -552,7 +1080,7 @@
     "passed": true
   },
   {
-    "name": "Customer registration",
+    "name": "Borrower registration",
     "width": 1024,
     "height": 768,
     "passed": true
@@ -570,7 +1098,7 @@
     "passed": true
   },
   {
-    "name": "Admin Rentals",
+    "name": "Admin Loans",
     "width": 1024,
     "height": 768,
     "passed": true
@@ -582,7 +1110,7 @@
     "passed": true
   },
   {
-    "name": "Admin Customers",
+    "name": "Admin Borrowers",
     "width": 1024,
     "height": 768,
     "passed": true
@@ -630,6 +1158,84 @@
     "passed": true
   },
   {
+    "name": "admin Categories",
+    "width": 1024,
+    "height": 768,
+    "passed": true
+  },
+  {
+    "name": "admin Returns",
+    "width": 1024,
+    "height": 768,
+    "passed": true
+  },
+  {
+    "name": "admin Overdue",
+    "width": 1024,
+    "height": 768,
+    "passed": true
+  },
+  {
+    "name": "admin Reservations",
+    "width": 1024,
+    "height": 768,
+    "passed": true
+  },
+  {
+    "name": "admin Users",
+    "width": 1024,
+    "height": 768,
+    "passed": true
+  },
+  {
+    "name": "Add user dialog",
+    "width": 1024,
+    "height": 768,
+    "passed": true
+  },
+  {
+    "name": "admin Maintenance",
+    "width": 1024,
+    "height": 768,
+    "passed": true
+  },
+  {
+    "name": "admin Payments",
+    "width": 1024,
+    "height": 768,
+    "passed": true
+  },
+  {
+    "name": "Payment instructions",
+    "width": 1024,
+    "height": 768,
+    "passed": true
+  },
+  {
+    "name": "admin Transactions",
+    "width": 1024,
+    "height": 768,
+    "passed": true
+  },
+  {
+    "name": "admin Revenue reports",
+    "width": 1024,
+    "height": 768,
+    "passed": true
+  },
+  {
+    "name": "admin Activity logs",
+    "width": 1024,
+    "height": 768,
+    "passed": true
+  },
+  {
+    "name": "admin Settings",
+    "width": 1024,
+    "height": 768,
+    "passed": true
+  },
+  {
     "name": "admin logout confirmation",
     "width": 1024,
     "height": 768,
@@ -654,19 +1260,61 @@
     "passed": true
   },
   {
-    "name": "Customer My rentals",
+    "name": "Customer My loans",
     "width": 1024,
     "height": 768,
     "passed": true
   },
   {
-    "name": "Customer rental details",
+    "name": "Customer loan details",
     "width": 1024,
     "height": 768,
     "passed": true
   },
   {
     "name": "Customer request form",
+    "width": 1024,
+    "height": 768,
+    "passed": true
+  },
+  {
+    "name": "customer My reservations",
+    "width": 1024,
+    "height": 768,
+    "passed": true
+  },
+  {
+    "name": "customer Borrowing history",
+    "width": 1024,
+    "height": 768,
+    "passed": true
+  },
+  {
+    "name": "customer Notifications",
+    "width": 1024,
+    "height": 768,
+    "passed": true
+  },
+  {
+    "name": "customer My payments",
+    "width": 1024,
+    "height": 768,
+    "passed": true
+  },
+  {
+    "name": "customer Payment history",
+    "width": 1024,
+    "height": 768,
+    "passed": true
+  },
+  {
+    "name": "customer Borrowing guidelines",
+    "width": 1024,
+    "height": 768,
+    "passed": true
+  },
+  {
+    "name": "customer Profile & settings",
     "width": 1024,
     "height": 768,
     "passed": true
@@ -690,7 +1338,7 @@
     "passed": true
   },
   {
-    "name": "Customer registration",
+    "name": "Borrower registration",
     "width": 1440,
     "height": 900,
     "passed": true
@@ -708,7 +1356,7 @@
     "passed": true
   },
   {
-    "name": "Admin Rentals",
+    "name": "Admin Loans",
     "width": 1440,
     "height": 900,
     "passed": true
@@ -720,7 +1368,7 @@
     "passed": true
   },
   {
-    "name": "Admin Customers",
+    "name": "Admin Borrowers",
     "width": 1440,
     "height": 900,
     "passed": true
@@ -768,6 +1416,84 @@
     "passed": true
   },
   {
+    "name": "admin Categories",
+    "width": 1440,
+    "height": 900,
+    "passed": true
+  },
+  {
+    "name": "admin Returns",
+    "width": 1440,
+    "height": 900,
+    "passed": true
+  },
+  {
+    "name": "admin Overdue",
+    "width": 1440,
+    "height": 900,
+    "passed": true
+  },
+  {
+    "name": "admin Reservations",
+    "width": 1440,
+    "height": 900,
+    "passed": true
+  },
+  {
+    "name": "admin Users",
+    "width": 1440,
+    "height": 900,
+    "passed": true
+  },
+  {
+    "name": "Add user dialog",
+    "width": 1440,
+    "height": 900,
+    "passed": true
+  },
+  {
+    "name": "admin Maintenance",
+    "width": 1440,
+    "height": 900,
+    "passed": true
+  },
+  {
+    "name": "admin Payments",
+    "width": 1440,
+    "height": 900,
+    "passed": true
+  },
+  {
+    "name": "Payment instructions",
+    "width": 1440,
+    "height": 900,
+    "passed": true
+  },
+  {
+    "name": "admin Transactions",
+    "width": 1440,
+    "height": 900,
+    "passed": true
+  },
+  {
+    "name": "admin Revenue reports",
+    "width": 1440,
+    "height": 900,
+    "passed": true
+  },
+  {
+    "name": "admin Activity logs",
+    "width": 1440,
+    "height": 900,
+    "passed": true
+  },
+  {
+    "name": "admin Settings",
+    "width": 1440,
+    "height": 900,
+    "passed": true
+  },
+  {
     "name": "admin logout confirmation",
     "width": 1440,
     "height": 900,
@@ -792,19 +1518,61 @@
     "passed": true
   },
   {
-    "name": "Customer My rentals",
+    "name": "Customer My loans",
     "width": 1440,
     "height": 900,
     "passed": true
   },
   {
-    "name": "Customer rental details",
+    "name": "Customer loan details",
     "width": 1440,
     "height": 900,
     "passed": true
   },
   {
     "name": "Customer request form",
+    "width": 1440,
+    "height": 900,
+    "passed": true
+  },
+  {
+    "name": "customer My reservations",
+    "width": 1440,
+    "height": 900,
+    "passed": true
+  },
+  {
+    "name": "customer Borrowing history",
+    "width": 1440,
+    "height": 900,
+    "passed": true
+  },
+  {
+    "name": "customer Notifications",
+    "width": 1440,
+    "height": 900,
+    "passed": true
+  },
+  {
+    "name": "customer My payments",
+    "width": 1440,
+    "height": 900,
+    "passed": true
+  },
+  {
+    "name": "customer Payment history",
+    "width": 1440,
+    "height": 900,
+    "passed": true
+  },
+  {
+    "name": "customer Borrowing guidelines",
+    "width": 1440,
+    "height": 900,
+    "passed": true
+  },
+  {
+    "name": "customer Profile & settings",
     "width": 1440,
     "height": 900,
     "passed": true
@@ -828,7 +1596,7 @@
     "passed": true
   },
   {
-    "name": "Customer registration",
+    "name": "Borrower registration",
     "width": 1920,
     "height": 1080,
     "passed": true
@@ -846,7 +1614,7 @@
     "passed": true
   },
   {
-    "name": "Admin Rentals",
+    "name": "Admin Loans",
     "width": 1920,
     "height": 1080,
     "passed": true
@@ -858,7 +1626,7 @@
     "passed": true
   },
   {
-    "name": "Admin Customers",
+    "name": "Admin Borrowers",
     "width": 1920,
     "height": 1080,
     "passed": true
@@ -906,6 +1674,84 @@
     "passed": true
   },
   {
+    "name": "admin Categories",
+    "width": 1920,
+    "height": 1080,
+    "passed": true
+  },
+  {
+    "name": "admin Returns",
+    "width": 1920,
+    "height": 1080,
+    "passed": true
+  },
+  {
+    "name": "admin Overdue",
+    "width": 1920,
+    "height": 1080,
+    "passed": true
+  },
+  {
+    "name": "admin Reservations",
+    "width": 1920,
+    "height": 1080,
+    "passed": true
+  },
+  {
+    "name": "admin Users",
+    "width": 1920,
+    "height": 1080,
+    "passed": true
+  },
+  {
+    "name": "Add user dialog",
+    "width": 1920,
+    "height": 1080,
+    "passed": true
+  },
+  {
+    "name": "admin Maintenance",
+    "width": 1920,
+    "height": 1080,
+    "passed": true
+  },
+  {
+    "name": "admin Payments",
+    "width": 1920,
+    "height": 1080,
+    "passed": true
+  },
+  {
+    "name": "Payment instructions",
+    "width": 1920,
+    "height": 1080,
+    "passed": true
+  },
+  {
+    "name": "admin Transactions",
+    "width": 1920,
+    "height": 1080,
+    "passed": true
+  },
+  {
+    "name": "admin Revenue reports",
+    "width": 1920,
+    "height": 1080,
+    "passed": true
+  },
+  {
+    "name": "admin Activity logs",
+    "width": 1920,
+    "height": 1080,
+    "passed": true
+  },
+  {
+    "name": "admin Settings",
+    "width": 1920,
+    "height": 1080,
+    "passed": true
+  },
+  {
     "name": "admin logout confirmation",
     "width": 1920,
     "height": 1080,
@@ -930,19 +1776,61 @@
     "passed": true
   },
   {
-    "name": "Customer My rentals",
+    "name": "Customer My loans",
     "width": 1920,
     "height": 1080,
     "passed": true
   },
   {
-    "name": "Customer rental details",
+    "name": "Customer loan details",
     "width": 1920,
     "height": 1080,
     "passed": true
   },
   {
     "name": "Customer request form",
+    "width": 1920,
+    "height": 1080,
+    "passed": true
+  },
+  {
+    "name": "customer My reservations",
+    "width": 1920,
+    "height": 1080,
+    "passed": true
+  },
+  {
+    "name": "customer Borrowing history",
+    "width": 1920,
+    "height": 1080,
+    "passed": true
+  },
+  {
+    "name": "customer Notifications",
+    "width": 1920,
+    "height": 1080,
+    "passed": true
+  },
+  {
+    "name": "customer My payments",
+    "width": 1920,
+    "height": 1080,
+    "passed": true
+  },
+  {
+    "name": "customer Payment history",
+    "width": 1920,
+    "height": 1080,
+    "passed": true
+  },
+  {
+    "name": "customer Borrowing guidelines",
+    "width": 1920,
+    "height": 1080,
+    "passed": true
+  },
+  {
+    "name": "customer Profile & settings",
     "width": 1920,
     "height": 1080,
     "passed": true

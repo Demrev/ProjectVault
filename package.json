@@ -1,22 +1,26 @@
 {
-    "name":  "projectvault",
-    "version":  "1.0.0",
-    "private":  true,
-    "type":  "module",
-    "scripts":  {
-                    "dev":  "vite --host 0.0.0.0",
-                    "build":  "vite build",
-                    "test:responsive":  "node scripts/check-responsive.mjs"
-                },
-    "dependencies":  {
-                         "lucide-react":  "^0.468.0",
-                         "react":  "^19.1.0",
-                         "react-dom":  "^19.1.0",
-                         "react-native":  "^0.80.0",
-                         "react-native-web":  "^0.21.0"
-                     },
-    "devDependencies":  {
-                            "@playwright/test":  "^1.65.0",
-                            "vite":  "^6.1.0"
-                        }
+    "name": "projectvault",
+    "version": "1.0.0",
+    "private": true,
+    "type": "module",
+    "scripts": {
+        "dev": "vite --host 0.0.0.0",
+        "build": "vite build",
+        "test:responsive": "node scripts/check-responsive.mjs",
+        "test:auth-ui": "node scripts/check-auth-design.mjs",
+        "maya:tunnel": "node scripts/maya-tunnel.mjs"
+    },
+    "dependencies": {
+        "chart.js": "^4.6.3",
+        "lucide-react": "^0.468.0",
+        "react": "^19.1.0",
+        "react-dom": "^19.1.0",
+        "react-native": "^0.80.0",
+        "react-native-web": "^0.21.0"
+    },
+    "devDependencies": {
+        "@ngrok/ngrok": "^1.8.1",
+        "@playwright/test": "^1.65.0",
+        "vite": "^6.1.0"
+    }
 }

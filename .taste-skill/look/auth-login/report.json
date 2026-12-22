@@ -1,0 +1,245 @@
+{
+ "format": "taste-look/1",
+ "kind": "dashboard",
+ "views": [
+  {
+   "height": 900,
+   "width": 1440,
+   "reduced": false,
+   "scroll": 0,
+   "firstBytes": 3345417,
+   "samples": 14,
+   "shape": {
+    "heading": [
+     35,
+     19,
+     28,
+     5
+    ],
+    "media": null,
+    "action": [
+     35,
+     42,
+     28,
+     6
+    ],
+    "rhythm": [],
+    "tones": [
+     6,
+     8,
+     22,
+     24,
+     9,
+     11,
+     6,
+     9,
+     31,
+     31,
+     10,
+     12,
+     7,
+     9,
+     27,
+     27,
+     10,
+     12,
+     7,
+     9,
+     24,
+     25,
+     10,
+     13
+    ],
+    "accent": null
+   },
+   "controls": 9,
+   "findings": [
+    {
+     "level": "review",
+     "code": "resource",
+     "where": "browser",
+     "what": "Fetch returned HTTP 401. Check the network panel."
+    }
+   ],
+   "counts": {},
+   "inspectMs": 1710,
+   "image": "desktop.jpg",
+   "frames": [
+    0
+   ],
+   "elapsedMs": 1846
+  },
+  {
+   "height": 844,
+   "width": 390,
+   "reduced": false,
+   "scroll": 0,
+   "firstBytes": 3345283,
+   "samples": 13,
+   "shape": {
+    "heading": [
+     8,
+     19,
+     84,
+     4
+    ],
+    "media": null,
+    "action": [
+     8,
+     42,
+     84,
+     6
+    ],
+    "rhythm": []
+   },
+   "controls": 9,
+   "findings": [
+    {
+     "level": "review",
+     "code": "resource",
+     "where": "browser",
+     "what": "Fetch returned HTTP 401. Check the network panel."
+    }
+   ],
+   "counts": {},
+   "inspectMs": 1799,
+   "image": "phone.jpg",
+   "frames": [
+    0
+   ],
+   "elapsedMs": 1848
+  },
+  {
+   "height": 768,
+   "width": 1024,
+   "reduced": false,
+   "scroll": 56,
+   "firstBytes": 3345283,
+   "samples": 14,
+   "shape": {
+    "heading": [
+     29,
+     17,
+     40,
+     5
+    ],
+    "media": null,
+    "action": [
+     29,
+     44,
+     40,
+     7
+    ],
+    "rhythm": []
+   },
+   "controls": 9,
+   "findings": [
+    {
+     "level": "review",
+     "code": "resource",
+     "where": "browser",
+     "what": "Fetch returned HTTP 401. Check the network panel."
+    }
+   ],
+   "counts": {},
+   "inspectMs": 1684,
+   "image": "1024x768.jpg",
+   "elapsedMs": 1804
+  },
+  {
+   "height": 1024,
+   "width": 768,
+   "reduced": false,
+   "scroll": 0,
+   "firstBytes": 3345283,
+   "samples": 14,
+   "shape": {
+    "heading": [
+     22,
+     23,
+     53,
+     3
+    ],
+    "media": null,
+    "action": [
+     22,
+     43,
+     53,
+     5
+    ],
+    "rhythm": []
+   },
+   "controls": 9,
+   "findings": [
+    {
+     "level": "review",
+     "code": "resource",
+     "where": "browser",
+     "what": "Fetch returned HTTP 401. Check the network panel."
+    }
+   ],
+   "counts": {},
+   "inspectMs": 1708,
+   "image": "768x1024.jpg",
+   "elapsedMs": 1807
+  },
+  {
+   "height": 720,
+   "width": 320,
+   "reduced": true,
+   "scroll": 53,
+   "firstBytes": 3345283,
+   "samples": 13,
+   "shape": {
+    "heading": [
+     10,
+     13,
+     81,
+     5
+    ],
+    "media": null,
+    "action": [
+     10,
+     44,
+     81,
+     7
+    ],
+    "rhythm": []
+   },
+   "controls": 9,
+   "findings": [
+    {
+     "level": "review",
+     "code": "resource",
+     "where": "browser",
+     "what": "Fetch returned HTTP 401. Check the network panel."
+    }
+   ],
+   "counts": {},
+   "inspectMs": 1751,
+   "image": "320x720.jpg",
+   "reflow": [
+    {
+     "standard": 16,
+     "root": 13,
+     "extra": 0
+    },
+    {
+     "standard": 20,
+     "root": 13,
+     "extra": 0
+    },
+    {
+     "standard": 32,
+     "root": 13,
+     "extra": 0
+    }
+   ],
+   "elapsedMs": 2049
+  }
+ ],
+ "readyMs": 799,
+ "sampledMs": 13334,
+ "elapsedMs": 14538,
+ "overview": "overview.jpg"
+}
